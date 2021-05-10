@@ -1,1 +1,1 @@
-teste
+https://github.com/ElginDeveloperCommunity/TEF-Elgin/wiki/Configura%C3%A7%C3%A3o-de-LOG---E1_TEFPay_Passivo
