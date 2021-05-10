@@ -1,1 +1,0 @@
-Docs - E1TEF Pay modulo passivo. 
