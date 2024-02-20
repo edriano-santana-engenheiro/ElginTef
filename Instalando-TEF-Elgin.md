@@ -1,0 +1,40 @@
+Essa wiki tem como objetivo auxiliar no momento da instalação do TEF Elgin.
+
+1º Passo:
+Fazer o download da ultima versão do instalador disponibilizada no github.
+
+![image](https://github.com/ElginDeveloperCommunity/TEF-Elgin/assets/137178495/de927d03-0227-492f-beb4-2ba061fe245b)
+
+2º Passo:
+Executar o instalador e seguir o passo a passo ilustrado abaixo:
+
+![image](https://github.com/ElginDeveloperCommunity/TEF-Elgin/assets/137178495/70b1b75c-90d0-46f4-8617-45a503bc2d45)
+
+**Legenda:**
+
+**Instala gerenciador padrão (Para clientes que utilizam o tef via troca de arquivos)**
+
+**Instala componentes E1_Connect (Para clientes que utilizam o tef via web)**
+
+**Client TEF (SEMPRE instalar o client TEF para comunicação do TEF)**
+
+![image](https://github.com/ElginDeveloperCommunity/TEF-Elgin/assets/137178495/2ca1db97-7893-492c-b081-577ca6639832)
+
+![image](https://github.com/ElginDeveloperCommunity/TEF-Elgin/assets/137178495/dee319fb-1258-4c38-ae5d-5868c8dd94fb)
+
+Pronto! O TEF estará instalado e atualizado com sucesso.
+
+Para certificarmos que o client esta atualizado, recomendamos que seja conferido para qual host esta apontando, conforme imagem abaixo:
+
+**Para homologação:**
+
+![image](https://github.com/ElginDeveloperCommunity/TEF-Elgin/assets/137178495/89e89b0f-444d-4e53-89e2-16f2d18383ab)
+
+
+**Para Produção:**
+
+![image](https://github.com/ElginDeveloperCommunity/TEF-Elgin/assets/137178495/5a3858f2-eb23-4b77-ab7e-7774cfe90176)
+
+
+
+
