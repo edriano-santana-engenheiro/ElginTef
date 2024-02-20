@@ -24,7 +24,7 @@ Executar o instalador e seguir o passo a passo ilustrado abaixo:
 
 Pronto! O TEF estará instalado e atualizado com sucesso.
 
-Para certificarmos que o client esta atualizado, recomendamos que seja conferido para qual host esta apontando, conforme imagem abaixo:
+Para certificarmos que o client TEF esta atualizado, recomendamos que seja conferido para qual host esta apontando, conforme imagem abaixo:
 
 **Para homologação:**
 
