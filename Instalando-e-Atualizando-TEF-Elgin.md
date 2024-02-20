@@ -1,4 +1,4 @@
-Essa wiki tem como objetivo auxiliar no momento da instalação do TEF Elgin.
+Essa wiki tem como objetivo auxiliar no momento da instalação ou atualização do TEF Elgin.
 
 1º Passo:
 Fazer o download da ultima versão do instalador disponibilizada no github.
