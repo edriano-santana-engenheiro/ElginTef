@@ -33,7 +33,8 @@ Para certificarmos que o client TEF esta atualizado, recomendamos que seja confe
 
 **Para Produção:**
 
-![image](https://github.com/ElginDeveloperCommunity/TEF-Elgin/assets/137178495/5a3858f2-eb23-4b77-ab7e-7774cfe90176)
+![image](https://github.com/ElginDeveloperCommunity/TEF-Elgin/assets/137178495/64c1013a-dc92-4cd5-a2fe-7f530f2dd98e)
+
 
 
 
