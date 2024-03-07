@@ -5,6 +5,9 @@ Fazer o download da ultima versão do instalador disponibilizada no github.
 
 ![image](https://github.com/ElginDeveloperCommunity/TEF-Elgin/assets/137178495/de927d03-0227-492f-beb4-2ba061fe245b)
 
+![image](https://github.com/ElginDeveloperCommunity/TEF-Elgin/assets/137178495/5faa71ad-653c-4a25-bf72-8fec6437403d)
+
+
 2º Passo:
 Executar o instalador e seguir o passo a passo ilustrado abaixo:
 
