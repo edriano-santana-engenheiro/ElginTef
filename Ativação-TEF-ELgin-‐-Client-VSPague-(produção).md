@@ -18,6 +18,8 @@ Resumidamente, o processo é o seguinte:
 4. Inicie novamente o Client TEF. Uma janela solicitando o CNPJ e um código de assinatura será exibida: 
 ![image](https://github.com/user-attachments/assets/70f1231a-a358-48e8-a1eb-4ef63dc35f2f)
 5. Insira as informações e clique em "Ativar". Caso não possua o código de assinatura, acesse https://tefelgin.com.br/ e localize seu pedido. O código estará na aba de históricos.  
+![image](https://github.com/user-attachments/assets/9a559b52-8200-42a7-a956-ae2e6b2ecb3d)
+
 <br></br>
 <br></br>
 Qualquer dúvida, acione nossa equipe de suporte pelo WhatsApp: http://wa.me/+5511998519559.
