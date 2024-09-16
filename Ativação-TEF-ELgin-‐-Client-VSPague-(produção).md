@@ -12,7 +12,7 @@ https://github.com/user-attachments/assets/bcf5672d-b9c0-4968-ae16-71550d78e3e9
 Resumidamente, o processo é o seguinte:
 
 1. Na área de trabalho, localize o atalho "Client TEF", clique com o botão direito e selecione Propriedades. 
-2. Na janela que será aberta, localize o campo "Destino" e, ao final da linha, adicione um espaço seguido de "-atv", clicando em "OK" para salvar as alterações.
+2. Na janela que será aberta, localize o campo "Destino" e, ao final da linha, adicione um espaço seguido de "-atv", clicando em "OK" para salvar as alterações.  
 ![-atv](https://github.com/user-attachments/assets/f2c24ae9-92af-4a9a-9d57-69b262a63621)
 3. Abra o gerenciador de tarefas e encerre todos os serviços Java™ existentes. 
 4. Inicie novamente o Client TEF. Uma janela solicitando o CNPJ e um código de assinatura será exibida: 
