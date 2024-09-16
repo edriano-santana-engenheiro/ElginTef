@@ -3,6 +3,8 @@ Olá Parceiro de Software e Revenda TEF Elgin,
 
 Esta documentação mostra o novo processo de ativação do client VSPague, para versões de TEF à partir da 01.26.00. Baixe a versão mais recente [aqui](https://github.com/ElginDeveloperCommunity/TEF-Elgin/tree/master/TEF%20ELGIN/Instaladores_Windows)
 
+Este processo substitui a necessidade de informar MAC Adress e Hostname das máquinas para ativação.
+
 Veja o processo no video abaixo:
 
 
