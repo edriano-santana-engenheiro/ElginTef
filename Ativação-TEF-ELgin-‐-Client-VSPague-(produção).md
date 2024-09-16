@@ -1,7 +1,7 @@
 Olá Parceiro de Software e Revenda TEF Elgin,
 <br><br/>
 
-Esta documentação mostra o novo processo de ativação do client VSPague, para versões de TEF à partir da 01.26.00.
+Esta documentação mostra o novo processo de ativação do client VSPague, para versões de TEF à partir da 01.26.00. Baixe a versão mais recente [aqui](https://github.com/ElginDeveloperCommunity/TEF-Elgin/tree/master/TEF%20ELGIN/Instaladores_Windows)
 
 Veja o processo no video abaixo:
 
