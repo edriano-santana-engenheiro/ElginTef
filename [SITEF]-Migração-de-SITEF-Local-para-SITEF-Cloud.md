@@ -85,7 +85,7 @@ Este processo está descrito nos manuais do portal TEF Elgin e nos vídeos abaix
   * https://www.youtube.com/watch?v=rINUQ1vaFhY
   
   
-Qualquer dúvida, estamos à disposição para ajudar no suporte, clicando [aqui](wa.me/+5511998519559)
+Qualquer dúvida, estamos à disposição para ajudar no suporte, clicando [aqui](https://api.whatsapp.com/send/?phone=%2B5511998519559&text&type=phone_number&app_absent=0)
 
 Abraço e até a próxima.  
 Equipe TEF Elgin
