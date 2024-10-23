@@ -12,7 +12,7 @@ Agora você pode compartilhar esse link com os seus técnicos e assistir ao trei
 <br></br>
 
 Treinamento SiTEF Express Elgin:
-
+https://elginbrasil-my.sharepoint.com/:v:/g/personal/marlon_muniz_elgin_com_br/EbMcZi_vlzRGuPVVfo32D8gBWbXi6Z_SOZ99xIy2ao4fYQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=tsdLVu
 
 <br></br>
 
