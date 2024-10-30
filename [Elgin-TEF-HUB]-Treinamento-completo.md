@@ -9,7 +9,7 @@ Agora você pode compartilhar esse link com os seus técnicos e assistir ao trei
 * Instalação (Gerenciador Padrão, E1_Connect, Client TEF, Contacless BIN);
 * Ativação do TEF Hub.
 * Configuração do diretório para troca de arquivos.
-* Caminhos de logs (E1, Auttar, VBI e Aditum).
+* Caminhos de logs.
 * Wiki Github.
 * Portal de transações (https://elgin.aditum.com.br/)
 * PIX (cadastro e ativação);
@@ -23,7 +23,7 @@ Treinamento Elgin TEF HUB:
 
 ### Dúvidas frequentes:  
 * Quais as diferenças entre os produtos TEF Elgin e TEF Hub?
-    * A quantidade de "motores TEF" em cada um, sendo apenas um no TEF Elgin (VBI/Destaxa) e 3 no TEF HUB (Aditum, Auttar e VBI/Destaxa)
+    * A quantidade de "motores TEF" em cada um, sendo apenas um no TEF Elgin e 3 no TEF HUB;
     * O pacote de instalação, visto que o TEF Elgin utiliza pacote com inicio "01" (https://github.com/ElginDeveloperCommunity/TEF-Elgin/tree/master/TEF%20ELGIN/Instaladores_Windows) e o TEF Hub inicia com "02" (https://github.com/ElginDeveloperCommunity/TEF-Elgin/tree/master/ELGIN%20TEF%20HUB/Instaladores%20Windows).
 
  
