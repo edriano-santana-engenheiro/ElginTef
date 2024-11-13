@@ -17,7 +17,7 @@ Nesta documentação iremos mostrar os cuidados necessários para garantir que a
 <br></br>
   
 Video completo com as instruções:  
-[Clique aqui para assistir.](https://elginbrasil-my.sharepoint.com/:v:/g/personal/marlon_muniz_elgin_com_br/EX4dZJhLMMhNvI49U_fKg9YBVzkAjjecSPCVB6MxeT53pw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=e0X9jf
+[Clique aqui para assistir.](https://elginbrasil-my.sharepoint.com/:v:/g/personal/marlon_muniz_elgin_com_br/EX4dZJhLMMhNvI49U_fKg9YBVzkAjjecSPCVB6MxeT53pw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=e0X9jf)
 
 <br></br>
 
