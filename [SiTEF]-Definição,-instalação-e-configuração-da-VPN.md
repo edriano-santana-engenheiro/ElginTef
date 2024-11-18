@@ -13,5 +13,4 @@ Abra a aplicação de configuração chamada de LSSConfig. A senha para iniciar 
 
 Feito a configuração, salve os dados e envie o código serial para Elgin realizar a ativação da VPN. O código a ser enviado se encontra no título da aplicação de configuração iniciado com LSS.
 
-Abra um chamado em https://elginbematech.com.br/chamado/ 
-Solicitando a ativação da VPN passando o número serial encontrado no passo anterior.
+Acione a equipe de suporte no contato wa.me/+5511998519559, solicitando a ativação da VPN passando o número serial encontrado no passo anterior.
