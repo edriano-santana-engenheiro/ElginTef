@@ -14,8 +14,8 @@ O arquivo é gravado no padrão `C:\Client\Audit\<AAAAMMDD>.aud`.<br/>
 Pode variar de acordo com a automação comercial. Caso a automação comercial crie o arquivo de requisição (intpos.001) em TEF_Dial, é possível que o .aud encontra-se em "C:\TEF_Dial\Audit".<br/>
 
 ### Arquivo CliSitef.ini<br/>
-É o arquivo no qual determinadas configurações são previamente definidas no PDV.<br/>
-Por exemplo, a tag `HabilitaTrace`, sob `[CliSiTef]` e `[CliSiTefl]`, está relacionada ao registro das informações executadas pela DLL CliSitef no [arquivo .dmp](https://github.com/ElginDeveloperCommunity/TEF-Elgin/wiki/%5BSITEF%5D-Principais-diret%C3%B3rios-e-arquivos/_edit#arquivo-dmp). Caso sejam incluídas as tags abaixo no CliSitef.ini, o .dmp registrará as informações: <br/><br/>
+É o arquivo no qual determinadas configurações são previamente definidas no PDV. O arquivo deve estar no mesmo diretório da DLL CliSitef utilizada pelo sistema de vendas.<br/>
+A tag `HabilitaTrace`, sob `[CliSiTef]` e `[CliSiTefl]`, está relacionada ao registro das informações executadas pela DLL CliSitef no [arquivo .dmp](https://github.com/ElginDeveloperCommunity/TEF-Elgin/wiki/%5BSITEF%5D-Principais-diret%C3%B3rios-e-arquivos/_edit#arquivo-dmp). Caso as tags abaixo sejam incluídas no CliSitef.ini, o .dmp registrará as informações: <br/><br/>
 [CliSiTef]<br/>
 HabilitaTrace=1<br/>
 [CliSiTefI]<br/>
