@@ -11,7 +11,7 @@ No Linux, o arquivo é gravado na pasta local, no padrão `CliSiTef.<AAAAMMDD>.d
 ### Arquivo .aud<br/>
 É o arquivo log gerado pelo Modular SITEF (troca de arquivos). <br/>
 O arquivo é gravado no padrão `C:\Client\Audit\<AAAAMMDD>.aud`.<br/>
-Pode variar de acordo com a automação comercial. Caso a automação comercial crie o arquivo de requisição (intpos.001) em TEF_Dial, é possível que o .aud encontra-se em "C:\TEF_Dial\Audit".<br/>
+Pode variar de acordo com a automação comercial. Caso a automação comercial crie o arquivo de requisição (IntPos.001) em TEF_Dial, é possível que o .aud encontra-se em "C:\TEF_Dial\Audit".<br/>
 
 ### Arquivo CliSitef.ini<br/>
 É o arquivo no qual determinadas configurações são previamente definidas no PDV. O arquivo deve estar no mesmo diretório da DLL CliSitef utilizada pelo sistema de vendas.<br/>
@@ -23,9 +23,14 @@ HabilitaTrace=1<br/>
 
 Caso seja aplicado `HabilitaTrace=0`, o .dmp não registrará as informações executadas pela DLL CliSitef.
 
-Itens como aplicação da porta do PIN-Pad, posteriormente configurada no computador, podem ser indicadas via o arquivo .ini via `[PinPadCompartilhado]` e `Porta=`. Segue exemplo:
+Itens como aplicação da porta do PIN-Pad, posteriormente configurada no computador, podem ser indicadas via o arquivo .ini via `[PinPadCompartilhado]` e `Porta=`. <br/> Segue exemplo:
 
-![image](https://github.com/user-attachments/assets/b9d69860-25cb-4b1f-9d9c-622716669582)
+![image](https://github.com/user-attachments/assets/b9d69860-25cb-4b1f-9d9c-622716669582)<br/>
 
+### Arquivo ClienteTrn.ini<br/>
+O arquivo é gravado no padrão `C:\Client\Audit\ClienteTrn.ini`.<br/>
+Pode variar de acordo com a automação comercial. Caso a automação comercial crie o arquivo de requisição (IntPos.001) em TEF_Dial, é possível que o arquivo ClienteTrn.ini encontra-se em "C:\TEF_Dial\Audit".<br/>
 
- 
+### Arquivo Cliente.ini<br/>
+O arquivo é gravado no padrão `C:\Client\Audit\Cliente.ini`.<br/>
+Pode variar de acordo com a automação comercial. Caso a automação comercial crie o arquivo de requisição (IntPos.001) em TEF_Dial, é possível que o arquivo Cliente.ini encontra-se em "C:\TEF_Dial\Audit".<br/>
