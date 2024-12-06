@@ -2,33 +2,30 @@ Olá parceiro TEF Elgin!
 
 Neste tópico são apresentados os principais arquivos e diretórios SITEF.
 
-**[Arquivo .dmp]**<br/>
-É o arquivo log gerado pela DLL SITEF (CliSitef). Por padrão é criada no diretório "C:\CliSitef".<br/>
+### Arquivo .dmp<br/>
+É o arquivo log gerado pela DLL SITEF (CliSitef).<br/>
 No Windows, o arquivo é gravado no padrão `C:\CliSiTef\CliSiTef.<AAAAMMDD>.dmp`.<br/>
 No Linux, o arquivo é gravado na pasta local, no padrão `CliSiTef.<AAAAMMDD>.dmp`.
 <br/>
 
-**[Arquivo .aud]**<br/>
-É o arquivo log gerado pelo Modular SITEF (troca de arquivos). <br/>Por padrão é criada no diretório "C:\Client\Audit". Pode variar de acordo com a automação comercial. Caso a automação comercial crie o arquivo de requisição (intpos.001) em TEF_Dial, é possível que o .aud encontra-se em "C:\TEF_Dial\Audit".<br/>
-**Exemplo:** `[DataDoArquivo].aud`. O arquivo "20241205.aud" é o log da data 05/12/2024.
-<br/>
+### Arquivo .aud<br/>
+É o arquivo log gerado pelo Modular SITEF (troca de arquivos). <br/>
+O arquivo é gravado no padrão `C:\Client\Audit\<AAAAMMDD>.aud`.<br/>
+Pode variar de acordo com a automação comercial. Caso a automação comercial crie o arquivo de requisição (intpos.001) em TEF_Dial, é possível que o .aud encontra-se em "C:\TEF_Dial\Audit".<br/>
 
-**[Arquivo CliSitef.ini]**<br/>
-É o arquivo no qual diversos pontos, relacionados a SITEF, podem ser configurados no ambiente do cliente.<br/> Este arquivo é gerado após a primeira execução da DLL no PDV.<br/>
-Por exemplo, a tag `HabilitaTrace`, sob `[CliSiTef]` e `[CliSiTefl]`, está relacionada ao registro das informações no .dmp. Caso sejam incluídas as tags abaixo no CliSitef.ini, o .dmp registrará as informações: <br/><br/>
+### Arquivo CliSitef.ini<br/>
+É o arquivo no qual determinadas configurações são previamente definidas no PDV.<br/>
+Por exemplo, a tag `HabilitaTrace`, sob `[CliSiTef]` e `[CliSiTefl]`, está relacionada ao registro das informações executadas pela DLL CliSitef no [arquivo .dmp](https://github.com/ElginDeveloperCommunity/TEF-Elgin/wiki/%5BSITEF%5D-Principais-diret%C3%B3rios-e-arquivos/_edit#arquivo-dmp). Caso sejam incluídas as tags abaixo no CliSitef.ini, o .dmp registrará as informações: <br/><br/>
 [CliSiTef]<br/>
 HabilitaTrace=1<br/>
-<br/>
 [CliSiTefI]<br/>
 HabilitaTrace=1<br/>
 
-Caso seja aplicado `HabilitaTrace=0`, o .dmp não registrará informações.
+Caso seja aplicado `HabilitaTrace=0`, o .dmp não registrará as informações executadas pela DLL CliSitef.
 
-No Windows, o arquivo é gravado no padrão C:\CliSiTef\CliSiTef.<AAAAMMDD>.dmp.
+Itens como aplicação da porta do PIN-Pad, posteriormente configurada no computador, podem ser indicadas via o arquivo .ini via `[PinPadCompartilhado]` e `Porta=`. Segue exemplo:
 
-
-
-
+![image](https://github.com/user-attachments/assets/b9d69860-25cb-4b1f-9d9c-622716669582)
 
 
  
