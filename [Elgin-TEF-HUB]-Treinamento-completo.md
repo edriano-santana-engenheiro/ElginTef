@@ -3,7 +3,6 @@ Olá parceiro TEF Elgin!
 Nesta documentação apresentamos o mesmo conteúdo do treinamento semanal Elgin TEF HUB, mas em um formato diferente: Video sob demanda! 
 Agora você pode compartilhar esse link com os seus técnicos e assistir ao treinamento na data e hora que for mais conveniente.
 
-
 ### Tópicos abordados TEF Hub:
 * Arquitetura (troca de arquivos e DLL);
 * Instalação (Gerenciador Padrão, E1_Connect, Client TEF, Contacless BIN);
@@ -16,7 +15,9 @@ Agora você pode compartilhar esse link com os seus técnicos e assistir ao trei
 * Dúvidas frequentes (após o link do video):
 
 Treinamento Elgin TEF HUB:  
-[Clique aqui para assistir.](https://elginbrasil-my.sharepoint.com/:v:/g/personal/marlon_muniz_elgin_com_br/EVZ19SgAbA5DpZGRzpJKaG0BgDQYi5pWK3AVudr7qkwCWw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=UckGvn)
+[Clique aqui para assistir.](https://vimeo.com/showcase/11434697)
+
+[![Little red riding hood](https://github.com/user-attachments/assets/047d5ed1-a0ed-4731-9918-37a44eaa6e39)](https://vimeo.com/showcase/11434697)
 
 <br></br>
 
