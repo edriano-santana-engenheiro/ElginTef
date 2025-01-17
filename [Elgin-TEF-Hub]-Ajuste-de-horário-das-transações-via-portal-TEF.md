@@ -1,6 +1,6 @@
 Olá parceiro TEF Hub! 
 
-**Realizou uma transação via TEF Hub as 12:00h, por exemplo, e via portal de transações (https://elgin.aditum.com.br/) ela é apresentada com o horário 130:00h ou mais? Sem problemas, siga o manual abaixo ou [clique aqui](https://github.com/user-attachments/files/18453296/Atualizacao_Horario_transacoes_TEFHUB.pdf) e baixe o manual via .pdf:**
+**Realizou uma transação via TEF Hub as 12:00h, por exemplo, e via portal de transações (https://elgin.aditum.com.br/) ela é apresentada com o horário 130:00h ou mais? Sem problemas, siga o manual abaixo ou [clique aqui](https://github.com/user-attachments/files/18453481/Atualizacao_Horario_transacoes_TEFHUB.pdf) e baixe o manual via .pdf:**
 
 # REALIZANDO DOWNLOAD DO .JAR
 
