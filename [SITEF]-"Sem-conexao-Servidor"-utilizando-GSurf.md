@@ -21,10 +21,18 @@ Verifique se o Serviço GSurfRSA Listener está sendo executado:<br/>
 
 Caso não possua o serviço instalado, favor verificar o processo de instalação e configuração da VPN GSurf via vídeo: https://youtu.be/Rat6eiRinug
 
-## Verificação das configurações SITEF via DLL (CliSitef)
+## Verificação das configurações SITEF via DLL (CliSitef) no PDV
 
-Em casos nos quais o sistema de vendas utiliza DLL TEF (CliSitef) para comunicar-se com a SITEF, certifique-se de informar o código de empresa, IP e número do terminal corretos via o PDV.
+Caso o sistema de vendas utilize DLL TEF (CliSitef) para comunicar-se com a SITEF, certifique-se de informar o `código de empresa`, `IP da VPN` e `número do terminal` via o PDV.
 
-O código de empresa é informado no pedido TEF (https://tefelgin.com.br/), por exemplo:
+* O código de empresa é informado no pedido TEF (https://tefelgin.com.br/), por exemplo:
+![image](https://github.com/user-attachments/assets/0f45a65f-8ff9-465f-93b3-f31716f0ccdc)
 
+* O `IP da VPN` por padrão é `127.0.0.1`
+* O `número do terminal` varia, sendo por exemplo "000001" para o primeiro PDV, "000002" para o segundo PDV e assim por seguinte.
 
+## Verificação das configurações SITEF via Client Modular no PDV
+
+Caso o sistema de vendas utilize troca de arquivos, via Client Modular, para comunicar-se com a SITEF, certifique-se de informar o `código de empresa`, `IP da VPN` e `número do terminal`.
+
+![image](https://github.com/user-attachments/assets/683a3597-a4f6-4f7a-80d9-b5aac3cd23ce)
