@@ -37,7 +37,7 @@ Caso não possua o serviço instalado, favor verificar o processo de instalaçã
 
 ## Verificação das configurações SITEF via DLL (CliSitef) no PDV
 
-Caso o sistema de vendas utilize DLL TEF (CliSitef) para comunicar-se com a SITEF, certifique-se de informar o `código de empresa`, `IP da VPN` e `número do terminal` via o PDV.
+Caso o sistema de vendas utilize DLL TEF (CliSitef) para comunicar-se com a SITEF, certifique-se de informar o `código de empresa`, `IP da VPN` e `número do terminal` no PDV.
 
 * O código de empresa é informado no pedido TEF (https://tefelgin.com.br/), por exemplo:
 ![image](https://github.com/user-attachments/assets/0f45a65f-8ff9-465f-93b3-f31716f0ccdc)
@@ -78,8 +78,3 @@ Qualquer dúvida, estamos à disposição para ajudar no suporte, clicando [aqui
 
 Abraço e até a próxima.<br/>
 Equipe TEF Elgin
-
-
-
-
-
