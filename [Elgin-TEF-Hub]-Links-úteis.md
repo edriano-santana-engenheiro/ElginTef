@@ -1,4 +1,4 @@
-Bem-vindo a Wiki Elgin TEF HUB!
+Bem-vindo a Wiki Elgin TEF Hub!
 
 Abaixo estão os links mais importantes para facilitar o seu dia à dia:
 
