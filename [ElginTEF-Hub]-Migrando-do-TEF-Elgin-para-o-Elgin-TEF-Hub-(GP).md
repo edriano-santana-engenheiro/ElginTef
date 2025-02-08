@@ -1,6 +1,6 @@
 Olá parceiro TEF Elgin! 
 
-Nesta documentação iremos mostrar os cuidados necessários para garantir que a sua migração do TEF Elgin para o Elgin TEF HUB seja suave e sem dificuldades.
+Nesta documentação iremos mostrar os cuidados necessários para garantir que a sua migração do TEF Elgin para o Elgin TEF Hub seja suave e sem dificuldades.
 
 > Reforçando que esse material é específico para softwares homologados utilizando o modo de comunicação por troca de arquivo/Gerenciador Padrão no TEF Elgin.  
 <br></br>
@@ -24,4 +24,4 @@ Video completo com as instruções:
 Caso tenha qualquer dúvida, procure a equipe de Homologação TEF no WhatsApp: https://linktr.ee/elgin_meios_de_pagamento
 
 Até a próxima!  
-Elgin TEF HUB
+Elgin TEF Hub
