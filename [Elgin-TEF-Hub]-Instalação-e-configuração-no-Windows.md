@@ -12,7 +12,7 @@ Para instalação e configuração do TEF Hub, [clique aqui](https://elginbrasil
     * **Para uso em Produção**: -h app-prod-2.destaxa.cloud -p 60606 -atv<br/>
     * **Para uso em Homologação**: -h app-partner.destaxa.cloud -p 60410
 
-Caso tenha qualquer dúvida, procure a equipe de Homologação TEF no WhatsApp: https://linktr.ee/elgin_meios_de_pagamento
+Caso tenha qualquer dúvida, procure a equipe de suporte TEF no WhatsApp: https://linktr.ee/elgin_meios_de_pagamento
 
 Até a próxima!<br/>
 Elgin TEF HUB
