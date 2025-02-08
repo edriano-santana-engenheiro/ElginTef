@@ -44,7 +44,7 @@ Elas devem ser coletadas neste momento e armazenadas em local seguro para envio 
 
 Qualquer dúvida no processo de inclusão do pedido, basta falar com seu Gerente Comercial Regional!
 
-Estamos à disposição para ajudar.
+Estamos à disposição para ajudar.<br/>
 Equipe Meios de Pagamento Elgin.
 
 ***
