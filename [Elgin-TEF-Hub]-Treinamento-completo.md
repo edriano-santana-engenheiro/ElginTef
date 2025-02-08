@@ -46,8 +46,7 @@ Treinamento Elgin TEF HUB:
   
 <br></br>  
 
-
 Caso tenha qualquer dúvida, procure a equipe de Homologação TEF no WhatsApp: https://linktr.ee/elgin_meios_de_pagamento
 
 Até a próxima!  
-Elgin TEF HUB
+Elgin TEF Hub
