@@ -11,7 +11,7 @@ No vídeo abaixo ou [clicando aqui](https://elginbrasil-my.sharepoint.com/:v:/g/
 * Na instalação do driver Gertec no PIN-Pad PPC930, as opções 'Driver' e 'Serial Manager' devem ser selecionadas:<br/>
 ![image](https://github.com/user-attachments/assets/8f068348-d544-4ca7-8b32-c3abbbde7c63)
 
-* O procedimento descrito na WIKI Desabilitar suspensão seletiva USB (https://github.com/ElginDeveloperCommunity/TEF-Elgin/wiki/Desabilitar-suspens%C3%A3o-seletiva-USB) também pode ser efetuado, caso o PDV seja notebook
+* O procedimento descrito na WIKI **Desabilitar suspensão seletiva USB** (https://github.com/ElginDeveloperCommunity/TEF-Elgin/wiki/Desabilitar-suspens%C3%A3o-seletiva-USB) também pode ser efetuado, caso o PDV seja notebook
 
 <br/>
 Caso tenha qualquer dúvida, procure a equipe de suporte TEF no WhatsApp: https://linktr.ee/elgin_meios_de_pagamento
