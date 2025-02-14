@@ -15,8 +15,7 @@ No vídeo abaixo ou [clicando aqui](https://elginbrasil-my.sharepoint.com/:v:/g/
 
 <br/>
 Caso tenha qualquer dúvida, procure a equipe de suporte TEF no WhatsApp: https://linktr.ee/elgin_meios_de_pagamento
-
-<br/>
+<br/><br/>
 Até a próxima!<br/>
 Elgin TEF HUB
 
