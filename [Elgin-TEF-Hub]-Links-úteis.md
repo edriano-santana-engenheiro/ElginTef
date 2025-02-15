@@ -8,7 +8,7 @@ Abaixo estão os links mais importantes para facilitar o seu dia a dia:
 ## Documentação
 [Link para a Documentação do ElginTEF](https://elgindevelopercommunity.github.io/group__g7.html)
 
-[Como instalar e atualizar o TEF Hub via Windows](https://github.com/ElginDeveloperCommunity/TEF-Elgin/wiki/%5BElgin-TEF-Hub%5D-Instala%C3%A7%C3%A3o-e-configura%C3%A7%C3%A3o-no-Windows)
+[Como instalar e atualizar o TEF Hub via Windows](https://github.com/ElginDeveloperCommunity/TEF-Elgin/wiki/%5BElgin-TEF-Hub%5D-Instala%C3%A7%C3%A3o-e-configura%C3%A7%C3%A3o-no-Windows)<br/>
 [Vídeo de Instalação TEF Elgin Android](https://www.youtube.com/watch?v=TTlOsKhe9LU)  
 [Vídeo de Instalação TEF Elgin Android WEB](https://www.youtube.com/watch?v=flQmU8Stv6E)  
 
