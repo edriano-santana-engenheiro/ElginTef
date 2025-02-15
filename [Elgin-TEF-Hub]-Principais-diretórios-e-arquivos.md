@@ -63,8 +63,8 @@ Para encontrar o LogCTFClient registrado em datas anteriores, siga `C:\CTFClient
 
 ## ![image](https://github.com/user-attachments/assets/f6641d6c-c2e4-40b2-a4c8-3f75776c4cff) Log Aditum
 
-### **DICA**
-Abra a pasta citada via tecla Win + R:
+### **DICA:**
+Para abrir a pasta que virá a ser citada, pressione as teclas Win + R:
 
 ![image](https://github.com/user-attachments/assets/58611b30-6a29-47f7-a8db-ab178a81c2c5)
 
