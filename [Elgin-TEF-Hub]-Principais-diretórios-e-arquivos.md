@@ -5,20 +5,20 @@ Este tópico apresenta os principais arquivos e diretórios SITEF.
 ## ![image](https://github.com/user-attachments/assets/1af28a5b-0332-4491-8272-4525673c4d10) Logs e arquivos TEF <br/>
 ![image](https://github.com/user-attachments/assets/9a506269-d409-46db-b75a-f784f86074a5)
 ### Log E1
-* É gravado no padrão `C:\Elgin\TEF\log\e1.log`
+* É gravado no padrão `C:\Elgin\TEF\log\e1.log`. <br/> Este arquivo possui o registro das operações realizadas pela DLL TEF, sendo esta executada pelo Gerenciador Padrão TEF ou pelo sistema de vendas.<br/>
 ### Log Updater E1<br/>
-* É gravado no padrão `C:\Elgin\TEF\updater.json`<br/>
+* É gravado no padrão `C:\Elgin\TEF\updater.log`.<br/> Este arquivo possui o registro da verificação automática de atualização do pacote TEF Hub.<br/>
 ### Arquivo E1 Tef Configs<br/>
-* É gravado no padrão `‪C:\Elgin\TEF\Dats\e1_tef_configs.json`<br/>
+* É gravado no padrão `‪C:\Elgin\TEF\Dats\e1_tef_configs.json`.<br/> Este arquivo possui as configurações TEF do PDV. O texto apresentado no PIN-Pad, por exemplo, pode ser alterado via o parâmetro "textoPinpad".<br/>
 ### Arquivo Config Tef<br/>
-* É gravado no padrão `‪C:\Elgin\TEF\config_tef.json`<br/>
+* É gravado no padrão `‪C:\Elgin\TEF\config_tef.json`.<br/> Este arquivo possui as configurações do Gerenciador Padrão TEF Hub. Via ele, customizações relacionadas a fontes, cores e icone do mesmo podem ser alteradas. Via os parâmetros "path_in" e "path_out", o caminho de requisição e resposta do Intpos podem ser configurados.
 
 ## ![image](https://github.com/user-attachments/assets/1af28a5b-0332-4491-8272-4525673c4d10) Logs e arquivos E1 Connect<br/>
 ![image](https://github.com/user-attachments/assets/1696607e-ad9c-4ec2-847e-60024bcdd7fe)
 ### Log E1 Connect Main<br/>
 * É gravado no padrão `‪C:\Elgin\E1_Connect\e1_connect_main.log`<br/>
 ### Log E1 Connect Configs<br/>
-* É gravado no padrão `‪C:\Elgin\E1_Connect\e1_connect_configs.json`<br/>
+* É gravado no padrão `‪C:\Elgin\E1_Connect\e1_connect_configs.json`.<br/> Este arquivo possui as Request e Returns HTTP enviadas do sistema de vendas ao E1_Connect e vice-versa.
 ### Log E1 Connect API<br/>
 * É gravado no padrão `‪‪C:\Elgin\E1_Connect\e1_connect_api.log`<br/>
 
