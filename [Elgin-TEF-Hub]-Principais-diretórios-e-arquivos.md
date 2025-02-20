@@ -31,12 +31,14 @@ Este tópico apresenta os principais arquivos e diretórios SITEF.
 ![image](https://github.com/user-attachments/assets/8335260a-b8da-4ccd-8cb5-43264a72c045)
 
 ### Arquivo .conf
-* É gravado no padrão `C:\VBI\V$Pague\Client\V$PagueClient_<CNPJ do cliente>_Loja001_<ID do terminal>.conf`
+* É gravado no padrão `C:\VBI\V$Pague\Client\V$PagueClient_<CNPJ do cliente>_Loja001_<ID do terminal>.conf`.
+Este arquivo é criado após a carga de tabelas ser realizada no PIN-Pad. Para forçar uma carga de tabelas, feche o V$Pague, apague este arquivo e em seguida, inicie o V$Pague.
 
 ![image](https://github.com/user-attachments/assets/1bc83606-e43e-4aac-9238-2e064168d2f7)
 
 ### Pasta .config
-* É gravado no padrão `‪C:\VBI\V$Pague\Client\.config`
+* É gravado no padrão `‪C:\VBI\V$Pague\Client\.config`.
+Este arquivo é criado após o V$Pague ser ativado com base no CNPJ do estabelecimento do cliente + código de assinatura.
 
 ![image](https://github.com/user-attachments/assets/4f021bf3-5b25-4601-89f3-93c433ab25a3)
 
