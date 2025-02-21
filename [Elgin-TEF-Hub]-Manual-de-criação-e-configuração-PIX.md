@@ -48,7 +48,25 @@ No exemplo abaixo o PSP PIX é Sicredi e a chave PIX é o CNPJ 14.200.166/0001-6
 
 ![image](https://github.com/user-attachments/assets/488424e0-ee43-4015-a2b7-84f0640ee64e)
 
-Feito isso, informe as demais credenciais PIX na aba Histórico do pedido TEF. A Sicredi gera 3 credenciais PIX: Chave PIX, Client ID e Secret ID. Informe-as. <br/> No exemplo abaixo a chave PIX é o CNPJ 14.200.166/0001-66, o Client ID é "XXX" e o Secret ID é "YYY".
+Feito isso, informe as demais credenciais PIX na aba Histórico do pedido TEF. <br/> A Sicredi gera 3 credenciais PIX: Chave PIX, Client ID e Secret ID. <br/><br/> No exemplo abaixo a chave PIX é o CNPJ 14.200.166/0001-66, o Client ID é "XXX" e o Secret ID é "YYY". <br/> **Após informar as credenciais** (1), selecione as opções **Salvar Histórico** (2) e logo após, **Salvar** (3)
 
 ![image](https://github.com/user-attachments/assets/5d7f427a-6884-47e1-8ab1-00c686844ade)
+
+# Aba para a anexação de arquivos
+
+**Caso o PSP PIX do cliente seja PagSeguro/PagBank**, além das credenciais PIX: Chave PIX, Client ID e Client Secret, também há dois certificados. Um com extensão .pem e o outro com extensão .key. <br/> Segue exemplo:<br/>
+![image](https://github.com/user-attachments/assets/26ee4035-95fa-42a8-86c2-a49a12356d3d)
+
+Via o pedido TEF do cliente, após realizar o procedimento descrito em [Manuais de criação das credenciais PIX no PSP](https://github.com/ElginDeveloperCommunity/TEF-Elgin/wiki/%5BElgin-TEF-Hub%5D-Manual-de-cria%C3%A7%C3%A3o-e-configura%C3%A7%C3%A3o-PIX#manuais-de-cria%C3%A7%C3%A3o-das-credenciais-pix-no-psp), siga até a aba "Arquivos", anexe ambos certificados, compactados em .zip, e salve o pedido TEF.
+
+![image](https://github.com/user-attachments/assets/f70cc877-4b02-4f26-9f63-1598b157b8ec)
+
+Isso feito, aguarde o pedido TEF ser atualizado. Acompanhe a aba Histórico do pedido.<br/><br/>
+
+Qualquer dúvida, estamos à disposição para ajudar no suporte, clicando [aqui](https://api.whatsapp.com/send/?phone=%2B5511998519559&text&type=phone_number&app_absent=0)
+
+Abraço e até a próxima.
+Equipe TEF Hub
+
+***
 
