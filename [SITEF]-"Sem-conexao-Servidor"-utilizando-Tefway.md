@@ -10,7 +10,7 @@ Certifique-se de liberar os IPs e portas abaixo. Estas são as utilizadas pela T
 ## Verificação da conectividade da VPN
 **1. Via CMD (Prompt de Comando), envie o comando `telnet 127.0.0.1 4096`<br/>**
 ![image](https://github.com/user-attachments/assets/aa50de95-7a4c-4228-ba58-3c5d4f1335d2)<br/>
-A tela abaixo significa que a comunicação está ocorrendo com sucesso:
+A tela abaixo significa que a comunicação está ocorrendo com sucesso. <br/> **Caso o problema persista ao testar venda via o sistema de vendas/automação comercial, verifique os próximos itens deste manual.**
 ![telnet_tela1 1](https://github.com/user-attachments/assets/be75678f-fcd8-4f87-bcde-17a4e6938791)
 
 **1.1 Caso seja retornado "`'telnet' não é reconhecido como um comando interno ou externo, um programa operável ou um arquivo em lotes`":**
