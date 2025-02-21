@@ -2,7 +2,11 @@
 
 Via SITEF Cloud (com VPN GSurf) é retornado "Sem conexão Servidor" ao iniciar funções transacionais ou administrativas? Verifique os itens abaixo:
 
-## Liberação de portas e URLs
+### Importante:
+
+* **Caso necessário, siga este link (https://youtu.be/Rat6eiRinug) para verificar o procedimento de instalação da VPN GSurf no computador.**
+
+# Liberação de portas e URLs
 
 Certifique-se de liberar o IP e portas abaixo. Estas são as utilizadas pela GSurf.<br/><br/>
 **IP:** 18.231.194.64/26
@@ -16,7 +20,7 @@ E DNS local 53/UDP<br/>
 
 Baixe e execute o [RequisitosGSurf.exe](https://github.com/user-attachments/files/18548973/requisitos.zip), envie "3" e verifique se os retornos serão "OK".
 
-## Verificação da conectividade da VPN
+# Verificação da conectividade da VPN
 **1. Via CMD (Prompt de Comando), envie o comando `telnet 127.0.0.1 4096`<br/>**
 ![image](https://github.com/user-attachments/assets/aa50de95-7a4c-4228-ba58-3c5d4f1335d2)<br/>
 A tela abaixo significa que a comunicação está ocorrendo com sucesso:
@@ -35,7 +39,16 @@ Verifique se o Serviço GSurfRSA Listener está sendo executado:<br/>
 
 Caso não possua o serviço instalado, favor verificar o processo de instalação e configuração da VPN GSurf via vídeo: https://youtu.be/Rat6eiRinug
 
-## Verificação das configurações SITEF via DLL (CliSitef) no PDV
+# Serviço sitef
+
+Via o GSClient (GSurfRSA Listener), no campo "Serviço" obrigatoriamente informe "sitef", tudo minúsculo. Caso não realize desta forma, o Telnet ([clique aqui para verificar o item](https://github.com/ElginDeveloperCommunity/TEF-Elgin/wiki/%5BSITEF%5D-%22Sem-conexao-Servidor%22-utilizando-GSurf#verifica%C3%A7%C3%A3o-da-conectividade-da-vpn)) retornará com a tela preta, porém o erro de conexão persistirá.
+
+![image](https://github.com/user-attachments/assets/f0fcdf2b-7818-4a10-8927-3d845682abb9)
+
+**Via o vídeo de instalação da VPN GSurf (https://youtu.be/Rat6eiRinug?t=291), é citado no minuto 4:50.**<br/>
+Caso tenha instalado de outra forma, reinstale-o.
+
+# Verificação das configurações SITEF via DLL (CliSitef) no PDV
 
 Caso o sistema de vendas utilize DLL TEF (CliSitef) para comunicar-se com a SITEF, certifique-se de informar o `código de empresa`, `IP da VPN` e `número do terminal` no PDV.
 
@@ -45,13 +58,13 @@ Caso o sistema de vendas utilize DLL TEF (CliSitef) para comunicar-se com a SITE
 * O `IP da VPN` por padrão é `127.0.0.1`
 * O `número do terminal` varia, sendo por exemplo "000001" para o primeiro PDV, "000002" para o segundo PDV e assim por seguinte.
 
-## Verificação das configurações SITEF via Client Modular no PDV
+# Verificação das configurações SITEF via Client Modular no PDV
 
 Caso o sistema de vendas utilize troca de arquivos, via Client Modular, para comunicar-se com a SITEF, certifique-se de informar o `código de empresa`, `IP da VPN` e `número do terminal`.
 
 ![image](https://github.com/user-attachments/assets/683a3597-a4f6-4f7a-80d9-b5aac3cd23ce)
 
-## Uso da CliSitef (DLL) e Modular de produção e atualizados
+# Uso da CliSitef (DLL) e Modular de produção e atualizados
 
 * Caso utilize Client Modular atualizado, via portal do cliente SITEF (https://portaldocliente.softwareexpress.com.br/), selecione a aba "Downloads", busque por "sitef.zip" e realize o download do Client Modular SITEF.
 
@@ -61,12 +74,12 @@ Caso o sistema de vendas utilize troca de arquivos, via Client Modular, para com
 
 Caso não tenha acesso ao portal do cliente SITEF, entre em contato com o suporte TEF produção via 11 99851-9559.
 
-## Conflito entre VPNs
+# Conflito entre VPNs
 
 Caso o cliente já utilizasse SITEF, porém via outra integradora (não sendo Elgin), certifique-se de que a VPN instalada por essa outra integradora foi desinstalada do computador.<br/>Para teste, pare o serviço GSurfRSA Listener, citado no item 1.2 do tópico [a seguir](https://github.com/ElginDeveloperCommunity/TEF-Elgin/wiki/%5BSITEF%5D-%22Sem-conexao-Servidor%22-utilizando-GSurf/_edit#verifica%C3%A7%C3%A3o-da-conectividade-da-vpn) e assim, envie o comando telnet. O retorno não deve ser OK, ou seja, tela preta.<br/>
 Caso seja, significa que outra VPN está utilizando a rota 127.0.0.1 4096. Desinstale-a.
 
-## Contato com o suporte TEF Elgin
+# Contato com o suporte TEF Elgin
 
 Caso os itens acima tenham sido validados, porém o problema persiste, favor:
 1. Capturar .dmp e/ou .aud do PDV. [Clique aqui](https://github.com/ElginDeveloperCommunity/TEF-Elgin/wiki/%5BSITEF%5D-Principais-diret%C3%B3rios-e-arquivos) para encontrar os caminhos dos arquivos <br/>
