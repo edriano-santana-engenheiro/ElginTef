@@ -6,6 +6,14 @@ Para realizar a inclusão do PIX quando utilizado TEF Hub ou  TEF Elgin, siga os
 
 * **PSP PIX significa Provedor de Serviços de Pagamento, ou seja, o autorizador PIX do cliente.**
   * Por exemplo: Itaú, Banco do Brasil, Santander e entre outros.<br/><br/>
+* **Para consultar os PSPs PIX homologados via TEF Hub, siga https://linktr.ee/elgin_meios_de_pagamento**<br/>
+  * Selecione a opção "Mapa Adquirentes, Bandeiras e PSPs Elgin TEF HUB e Outros Materiais";<br/>
+  * Em seguida, selecione a opção "Mapa Adquirentes, Bandeiras e PSPs Elgin TEF HUB e Outros Materiais" novamente;<br/>
+  * Selecione a opção "Adquirentes, Bandeira e PIX PSPs - Elgin TEF HUB";<br/>
+  * E por fim, selecione a aba "PIX & PSPs_v3".<br/><br/>
+![image](https://github.com/user-attachments/assets/379490a4-3fce-4354-967d-7effece24b51)
+
+
 * **As credenciais PIX alteram-se de acordo com o PSP**. 
   * Por exemplo, Itaú gera a chave PIX. Já a Sicredi gera a chave PIX, Client ID e Client Secret.
   * Consulte as credenciais necessárias a serem encaminhadas no pedido TEF do cliente via os manuais de cada PSP PIX.<br/><br/>
@@ -16,7 +24,6 @@ Para realizar a inclusão do PIX quando utilizado TEF Hub ou  TEF Elgin, siga os
 ![image](https://github.com/user-attachments/assets/11e96ec4-b5ce-430f-8249-8bcf7e6ba58c)
   * Para os demais PSPs PIX, verifique os itens listados com as iniciais "TEF ELGIN PIX":
 ![image](https://github.com/user-attachments/assets/b29ba2ad-924b-45fb-a4ee-cc91f4002626)
-
 
 # Manuais de criação das credenciais PIX no PSP
 
@@ -29,10 +36,19 @@ No campo **Descrição** (3), escreva "PIX" e assim, selecione o icone de busca 
 
 ![image](https://github.com/user-attachments/assets/e48e119f-cd8d-448d-bbf4-4b07c604cb39)
 
-Os manuais serão listados.<br/> Em caso de dúvida sobre a criação das credenciais PIX Itau para TEF Elgin ou TEF Hub, consulte o item "Importante" 
+Os manuais serão listados.<br/><br/> Em caso de dúvida sobre a criação das credenciais PIX Itau para TEF Elgin ou TEF Hub, consulte o item [Importante](https://github.com/ElginDeveloperCommunity/TEF-Elgin/wiki/%5BElgin-TEF-Hub%5D-Manual-de-cria%C3%A7%C3%A3o-e-configura%C3%A7%C3%A3o-PIX#importante), 3° ponto.
 
+# Inclusão das credenciais PIX no pedido TEF
 
+Com as credenciais PIX criadas no PSP, via o portal de pedidos TEF, entre no pedido do cliente que deseja incluir o PIX via TEF.
 
+Via a aba Geral, sob "Afiliações e Números Lógicos do Cliente", inclua a adquirente CardSE - PIX, informe o PSP PIX do cliente e no campo "Número Lógico". Feito isso, selecionar "Adicionar".
 
+No exemplo abaixo o PSP PIX é Sicredi e a chave PIX é o CNPJ 14.200.166/0001-66.
 
+![image](https://github.com/user-attachments/assets/488424e0-ee43-4015-a2b7-84f0640ee64e)
+
+Feito isso, informe as demais credenciais PIX na aba Histórico do pedido TEF. A Sicredi gera 3 credenciais PIX: Chave PIX, Client ID e Secret ID. Informe-as. <br/> No exemplo abaixo a chave PIX é o CNPJ 14.200.166/0001-66, o Client ID é "XXX" e o Secret ID é "YYY".
+
+![image](https://github.com/user-attachments/assets/5d7f427a-6884-47e1-8ab1-00c686844ade)
 
