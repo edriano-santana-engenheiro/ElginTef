@@ -41,7 +41,7 @@ Caso não possua o serviço instalado, favor verificar o processo de instalaçã
 
 # Serviço sitef
 
-Via o GSClient (GSurfRSA Listener), no campo "Serviço" obrigatoriamente informe "sitef", tudo minúsculo. Caso não realize desta forma, o Telnet ([clique aqui para verificar o item](https://github.com/ElginDeveloperCommunity/TEF-Elgin/wiki/%5BSITEF%5D-%22Sem-conexao-Servidor%22-utilizando-GSurf#verifica%C3%A7%C3%A3o-da-conectividade-da-vpn)) retornará com a tela preta, porém o erro de conexão persistirá.
+**Via o GSClient (GSurfRSA Listener), no campo "Serviço" obrigatoriamente informe "sitef", tudo minúsculo.** <br/> Caso não realize desta forma, o Telnet ([clique aqui para verificar o item](https://github.com/ElginDeveloperCommunity/TEF-Elgin/wiki/%5BSITEF%5D-%22Sem-conexao-Servidor%22-utilizando-GSurf#verifica%C3%A7%C3%A3o-da-conectividade-da-vpn)) retornará com a tela preta, porém o erro de conexão via PDV persistirá.
 
 ![image](https://github.com/user-attachments/assets/f0fcdf2b-7818-4a10-8927-3d845682abb9)
 
