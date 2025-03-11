@@ -34,6 +34,7 @@ Após CNPJ, irá solicitar o ID Terminal, **Deixe em branco**.
  
 Logo após esse processo nos enviei por favor o HOSTNAME da sua máquina para podermos liberar no servidor e habilitar o ambiente. 
 
+OBS: Para utilizar o TEF é necessário o uso de um PINPAD.
 
 
 
