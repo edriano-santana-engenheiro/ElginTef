@@ -2,7 +2,7 @@
 
 ## Envio de logs
 
-Inicie o aplicativo ELGIN TEF HUB - LogUploader, selecione "Enviar logs" e após ser informado "Logs enviados com sucesso!", copie o código de sessão selecionando "Copiar".
+No computador do cliente (o qual irá extrair os logs), inicie o aplicativo ELGIN TEF HUB - LogUploader, selecione "Enviar logs" e após ser informado "Logs enviados com sucesso!", copie o código de sessão selecionando "Copiar".
 
 ## Download do aplicativo
 
