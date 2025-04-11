@@ -1,7 +1,8 @@
 **Olá, parceiro TEF Elgin!**
 
 Para forçar uma carga de tabelas TEF, quando utilizado SITEF Cloud, siga o procedimento abaixo.<br/>
->IMPORTANTE: É um pré-requisito garantir que os produtos, bandeiras e formas de pagamento estão liberados na adquirente. O procedimento abaixo garante que o TEF estará atualizado com base no que a adquirente houver liberado para o estabelecimento.
+> [!IMPORTANT]
+> É um pré-requisito garantir que os produtos, bandeiras e formas de pagamento estão liberados na adquirente. O procedimento abaixo garante que o TEF estará atualizado com base no que a adquirente houver liberado para o estabelecimento.
 
 ## [![My Skills](https://skillicons.dev/icons?i=windows&perline=1)](https://skillicons.dev) Windows
 Renomeie a pasta `C:\Clisitef\Chavesclisitef` para `C:\Clisitef\Chavesclisitef.old` ou qualquer outro nome. Em seguida, reinicie o sistema de vendas (Automação Comercial).
