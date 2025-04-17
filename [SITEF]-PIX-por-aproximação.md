@@ -1,6 +1,6 @@
 **Olá parceiro TEF Elgin!**
 
-Para transacionar PIX por aproximação via SITEF, verifique se o PDV (ponto de venda) do cliente atende os pré-requisitos, versões mínimas e modelo de PinPads citados a seguir e caso sim, gere o QRCode PIX e aproxime o cartão! 
+Para transacionar PIX por aproximação via SITEF, verifique se o PDV (ponto de venda) do cliente atende aos pré-requisitos, versões mínimas e modelos de PinPads citados a seguir e caso sim, gere o QRCode PIX e aproxime o cartão! 
 
 ### ✏️ O que é PSP?
 A sigla 'PSP' significa 'Prestador de Serviços de Pagamento', ou seja, o órgão responsável pela autorização da transação.<br/>
