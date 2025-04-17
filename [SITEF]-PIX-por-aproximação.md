@@ -4,7 +4,9 @@ Para transacionar PIX por aproximação via SITEF, verifique se o PDV (ponto de 
 
 ### ✏️ O que é PSP?
 A sigla 'PSP' significa 'Prestador de Serviços de Pagamento', ou seja, o órgão responsável pela autorização da transação.<br/>
-Neste caso, **exemplos de PSPs PIX** são: Itaú, Santender, Bradesco, Sicredi e afins. <br/> Quando referente a transação TEF **via cartão**, **exemplos de PSPs** são: Cielo, REDE, PagSeguro e afins.
+
+> [!tip]  
+> Exemplos de PSPs PIX: Itaú, Santender, Bradesco, Sicredi e afins.
 
 ### 📌 Pré-requisitos
 O pagamento é realizado através do Wallet (carteira) do Google juntos aos bancos que já se adaptaram.
