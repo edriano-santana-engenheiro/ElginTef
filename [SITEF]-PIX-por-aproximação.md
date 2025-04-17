@@ -43,7 +43,7 @@ Para ter acesso às versões atualizadas da CliSiTef.dll, PDVCliSiTef ou Client 
 
 ### ➡️ Quais PinPads estão certificados para transacionarem via PIX por aproximação?
 
-Estão homologados até a data 17/04/2024, os seguintes PinPads:
+Estão homologados até a data 17/04/2025, os seguintes PinPads:
 * PPC930;
 * PPC940;
 * Lane3600;
