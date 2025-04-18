@@ -9,7 +9,8 @@ A sigla 'PSP' significa 'Prestador de Serviços de Pagamento', ou seja, o órgã
 > Exemplos de PSPs PIX: Itaú, Santander, Bradesco, Sicredi e afins.
 
 ### 📌 Pré-requisitos
-O pagamento é realizado através do Wallet (carteira) do Google juntos aos bancos que já se adaptaram.
+* O pagamento é realizado através do Wallet (carteira) do Google juntos aos bancos que já se adaptaram.
+* O dispositivo (smartphone, por exemplo) a ser aproximado no PinPad, deve possuir NFC.
 
 > [!NOTE]  
 > Entre em contato com o PSP PIX para validar se ele já está adaptado.
@@ -18,11 +19,11 @@ O pagamento é realizado através do Wallet (carteira) do Google juntos aos banc
 Com "interface", nos referimos ao modo (DLL ou troca de arquivos) no qual o sistema de vendas/automação comercial comunica-se com a SITEF.
 
 Caso utilize a **CliSiTef.dll**, a versão mínima é: 7.0.117.104.r1<br/>
-Caso utilize troca de arquivos e esteja com o **Client Modular** instalado no PDV, migre-o para o **PDVCliSiTef**. A versão mínima é 1.2.0.50.
+Caso utilize troca de arquivos e esteja com o **Client Modular** instalado no PDV, migre para o **PDVCliSiTef**. A versão mínima é 1.2.0.50.
 
 **O que é PDVCliSiTef?**
 
-Os sistemas de vendas que utilizam troca de arquivos junto à SITEF, realizavam esta comunicação por meio do Client Modular.<br/> Agora foi lançado o PDVCliSiTef, o qual também inicia as operações TEF via troca de arquivos, ou seja, nenhuma alteração será necessária no sistema de vendas e ainda possui melhorias, como a possibilidade de transação PIX por aproximação.
+Os sistemas de vendas que utilizam troca de arquivos para comunicarem-se com a SITEF, realizavam esta comunicação por meio do Client Modular.<br/> Agora foi lançado o PDVCliSiTef, o qual também inicia as operações TEF via troca de arquivos, ou seja, nenhuma alteração será necessária no sistema de vendas e ainda possui melhorias, como a possibilidade de transação PIX por aproximação.
 
 Para ter acesso às versões atualizadas da CliSiTef.dll, PDVCliSiTef ou Client Modular, acesse o portal do cliente Software Express ou entre em contato com o time de suporte TEF da Elgin via (11) 99851-9559.
 
