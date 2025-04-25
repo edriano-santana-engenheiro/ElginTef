@@ -49,7 +49,7 @@ Os manuais serão listados.<br/><br/> Em caso de dúvida sobre a criação das c
 
 Com as credenciais PIX criadas no PSP, via o portal de pedidos TEF, entre no pedido do cliente que deseja incluir o PIX via TEF.
 
-Via a aba Geral, sob "Afiliações e Números Lógicos do Cliente", inclua a adquirente CardSE - PIX, informe o PSP PIX do cliente e no campo "Número Lógico". Feito isso, selecionar "Adicionar".
+Via a aba Geral, sob "Afiliações e Números Lógicos do Cliente", inclua a adquirente CardSE - PIX, informe o PSP PIX do cliente e no campo "Número Lógico" informe a chave PIX. Feito isso, selecionar "Adicionar".
 
 No exemplo abaixo o PSP PIX é Sicredi e a chave PIX é o CNPJ 14.200.166/0001-66.
 
