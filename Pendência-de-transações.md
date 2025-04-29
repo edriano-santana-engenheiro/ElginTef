@@ -89,6 +89,7 @@ O tratamento das transações pendentes, é realizado via o portal de transaçõ
   * Selecione o botão "+" da transação pendente:
 ![image](https://github.com/user-attachments/assets/05d9681e-1a2e-40c1-bb31-5641eb9e29b1)
   * Selecione "Confirmar transação", para confirmar a transação, ou "Cancelar transação" para desfazer/estornar a transação.
+
 ![image](https://github.com/user-attachments/assets/da4f2168-0c75-4424-818b-2753aa524f06)
 
 <br/><br/>
