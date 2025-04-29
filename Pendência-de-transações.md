@@ -14,7 +14,7 @@ Caso uma transação seja realizada e esta fique pendente de tratamento, o clien
 Caso não o faça, a adquirente irá realizar.<br/>
 
 > [!IMPORTANT]  
-> Recomendamos que os clientes (lojistas) verifiquem se possuem transações todo dia. Muitos verificam no fechamento do caixa ou do dia via o portal de transações do produto TEF utilizado.
+> Recomendamos que os clientes (lojistas) verifiquem se possuem transações pendentes ao menos uma vez ao dia (mais abaixo é informado como verificar). Muitos verificam no fechamento do caixa ou do dia via o portal de transações do produto TEF utilizado.
 
 
 O ponto é que existem adquirentes que desfazem transações pendentes e existem adquirentes que confirmam transações pendentes.<br/><br/>
