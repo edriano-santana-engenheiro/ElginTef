@@ -96,6 +96,7 @@ O tratamento das transações pendentes, é realizado via o portal de transaçõ
 Caso tenha qualquer dúvida, procure a equipe de suporte TEF no WhatsApp: https://linktr.ee/elgin_meios_de_pagamento
 
 Até a próxima!<br/>
+Patrick Santos<br/>
 Elgin TEF HUB
 
 
