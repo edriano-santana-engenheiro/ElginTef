@@ -21,9 +21,7 @@ Por exemplo: Itaú, Banco do Brasil, Santander e entre outros.<br/><br/>
 
 ℹ️ **Para consultar os PSPs PIX homologados via TEF Hub, siga https://linktr.ee/elgin_meios_de_pagamento**<br/>
   * Selecione a opção "Mapa Adquirentes, Bandeiras e PSPs Elgin TEF HUB e Outros Materiais";<br/>
-  * Em seguida, selecione a opção "Mapa Adquirentes, Bandeiras e PSPs Elgin TEF HUB e Outros Materiais" novamente;<br/>
-  * Selecione a opção "Adquirentes, Bandeira e PIX PSPs - Elgin TEF HUB";<br/>
-  * E por fim, selecione a aba "PIX & PSPs_v3".<br/><br/>
+  * Selecione a aba "PIX & PSPs_v3".<br/><br/>
 ![image](https://github.com/user-attachments/assets/379490a4-3fce-4354-967d-7effece24b51)
 
 ✏️ **As credenciais PIX alteram-se de acordo com o PSP**. 
@@ -38,7 +36,7 @@ Por exemplo: Itaú, Banco do Brasil, Santander e entre outros.<br/><br/>
 ![image](https://github.com/user-attachments/assets/b29ba2ad-924b-45fb-a4ee-cc91f4002626)
 
 ❗ **Caso não possua a opção de alteração de informações no pedido TEF**, deslogue e logue novamente no portal de pedidos TEF.
-Caso o problema persista, entre em contato com o time do suporte TEF Elgin ou comercial TEF Elgin.
+Caso o problema persista, entre em contato com o time do suporte TEF Elgin ou comercial TEF Elgin clicando [aqui](https://api.whatsapp.com/send/?phone=%2B5511998519559&text&type=phone_number&app_absent=0).
 
 Por exemplo:<br/>
 ![Sem acesso à cadastro](https://github.com/user-attachments/assets/a467f62e-d245-404f-ab29-6b88a215589b)
