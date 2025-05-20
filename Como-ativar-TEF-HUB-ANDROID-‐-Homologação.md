@@ -19,6 +19,8 @@ OBS: Caso você trabalhe com pinpad bluetooth, após parear ele com o seu dispos
 
 5º Após clicar em confirmar, vai aparecer uma tela pedindo o ID do terminal, deixar sempre vazio.
 
+![WhatsApp Image 2025-03-10 at 13 24 35](https://github.com/user-attachments/assets/a5e4a9e1-03a2-477f-a620-b3651e0c0d71)
+
 ![concluido](https://github.com/user-attachments/assets/eab90e2e-f96f-4506-9d46-eb5a448ab478)
 
 **Configuração concluída com sucesso!**
