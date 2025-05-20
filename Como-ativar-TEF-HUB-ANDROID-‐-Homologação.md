@@ -1,4 +1,4 @@
-Para iniciarmos, fazer o download do aplicativo Elgin TEF HUB por aqui: 
+Para iniciarmos, fazer o download do aplicativo Elgin TEF HUB por aqui: [Instalador Elgin TEF HUB](https://github.com/ElginDeveloperCommunity/TEF-Elgin/tree/master/ELGIN%20TEF%20HUB)
 
 1º Ao abrir o aplicativo "Elgin TEF HUB", selecionar o icone de "engrenagem" e depois "cifrão", conforme imagem abaixo:
 
