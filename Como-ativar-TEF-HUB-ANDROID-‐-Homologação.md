@@ -1,6 +1,5 @@
 Para iniciarmos, fazer o download do aplicativo Elgin TEF HUB por aqui: 
 
-
 1º Ao abrir o aplicativo "Elgin TEF HUB", selecionar o icone de "engrenagem" e depois "cifrão", conforme imagem abaixo:
 
  ![WhatsApp Image 2025-03-10 at 13 21 45 (1)](https://github.com/user-attachments/assets/ed2149a5-8171-4afc-bc28-02766531216c)
