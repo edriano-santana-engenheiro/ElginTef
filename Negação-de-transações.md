@@ -15,7 +15,7 @@ Estes processos são divididos em etapas conhecidas como 'Pernas do TEF'.<br/>
 * Caso o comprovante TEF tenha sido impresso e a compra retirada do estabelecimento, a automação comercial deverá enviar o comando de confirmação da transação (CNF).
 * Caso a automação comercial por motivos como, não impressão do comprovante TEF, desistência de compra por parte do cliente e afins, desejar estornar a transação, deverá enviar o comando de desfazimento (NCN).
 
-## Exemplos de transações negadas
+## 👇 Exemplos de transações negadas
 ### Via TEF Hub:
 ![image](https://github.com/user-attachments/assets/b2c8a3d2-ff53-4f3a-b908-40491f5aa1e5)
 
@@ -36,9 +36,16 @@ Entre outros...
 ## 💬 Em caso de negação de venda em um cliente (isolado), o que faço?
 Inicialmente, solicite que o lojista entre em contato com a adquirente e verifique diretamente com eles o motivo da negação.
 Caso a adquirente informe que não possui negação por parte deles, solicite evidências ou formalização, via e-mail, deles e assim, entre em contato com o time de suporte TEF da Elgin via 11 99851-9559 (Whatsapp) ou [clique aqui](https://api.whatsapp.com/send/?phone=%2B5511998519559&text&type=phone_number&app_absent=0) para analisarmos.
+<br/>
+> [!IMPORTANT]
+> Caso entre em contato com o time do suporte TEF, **é importante que possua os logs TEF** e para isto, pode estar nos enviando via o procedimento da Wiki 'Envio de logs'. [Clicando aqui](https://github.com/ElginDeveloperCommunity/TEF-Elgin/wiki/Envio-de-logs), você será redirecionado.
 
 ## 💬 Em caso de negações de vendas em vários clientes ao mesmo tempo, o que faço?
 Entre em contato com o time de suporte TEF da Elgin via 11 99851-9559 (Whatsapp) ou [clique aqui](https://api.whatsapp.com/send/?phone=%2B5511998519559&text&type=phone_number&app_absent=0) e assim, o time verificará se há instabilidade validada pelo motor/integração TEF.
+<br/>
+
+> [!IMPORTANT]
+> Neste caso, **é importante que possua os logs TEF** e para isto, pode estar nos enviando via o procedimento da Wiki 'Envio de logs'. [Clicando aqui](https://github.com/ElginDeveloperCommunity/TEF-Elgin/wiki/Envio-de-logs), você será redirecionado.
 
 ## 💬 O retorno "Modo inválido" é uma negação da adquirente?
 Não necessariamente. <br/>
