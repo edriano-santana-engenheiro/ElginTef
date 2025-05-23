@@ -1,7 +1,7 @@
 ## Olá parceiro de software e revenda TEF Elgin!
 
 Vamos falar sobre transações negadas!<br/><br/>
-No ato de uma transação TEF, após o cartão ser aproximado, inserido ou utilizado via tarja magnética, a requisição é enviada do PDV ao servidor, do servidor é enviada à autorizadora/adquirente e assim, a adquirente aprova (ou não) a transação. Feito isto, a automação comercial enviará a confirmação (CNF) ou desfazimento (NCN) da transação. <br/><br/>
+No ato de uma transação TEF (Transferência Eletrônica de Fundos), após o cartão ser aproximado, inserido ou utilizado via tarja magnética, a requisição é enviada da automação comercial (PDV) ao servidor, do servidor é enviada à autorizadora/adquirente e assim, a adquirente aprova (ou não) a transação. Em caso de aprovação, a automação comercial enviará a confirmação (CNF) ou desfazimento (NCN) da transação. <br/><br/>
 Estes processos são divididos em etapas conhecidas como 'Pernas do TEF'.<br/>
 
 ## 📌 Pernas do TEF
