@@ -22,7 +22,6 @@ Estes processos são divididos em etapas conhecidas como 'Pernas do TEF'.<br/>
 ### Via SITEF:
 ![image](https://github.com/user-attachments/assets/d2f44c9a-d537-4d5b-a8d9-7ff328dff366)
 
-
 ## 💬 Entendi, mas porque uma transação é negada?
 Na segunda perna TEF, quando a adquirente recebe a solicitação, ela a nega. <br/> Isto ocorre por diversos motivos como:
 * O código do estabelecimento ou lógico TEF foi alterado na adquirente e não foi atualizado no pedido TEF;
@@ -36,9 +35,10 @@ Entre outros...
 
 ## 💬 Em caso de negação de venda em um cliente (isolado), o que faço?
 Inicialmente, solicite que o lojista entre em contato com a adquirente e verifique diretamente com eles o motivo da negação.
+Caso a adquirente informe que não possui negação por parte deles, solicite evidências ou formalização, via e-mail, deles e assim, entre em contato com o time de suporte TEF da Elgin via 11 99851-9559 (Whatsapp) ou [clique aqui](https://api.whatsapp.com/send/?phone=%2B5511998519559&text&type=phone_number&app_absent=0) para analisarmos.
 
 ## 💬 Em caso de negações de vendas em vários clientes ao mesmo tempo, o que faço?
-Entre em contato com o time de suporte TEF da Elgin via 11 99851-9559 (Whatsapp) ou [clique aqui!](https://api.whatsapp.com/send/?phone=%2B5511998519559&text&type=phone_number&app_absent=0) e assim, o time verificará se há instabilidade validada pelo motor/integração TEF.
+Entre em contato com o time de suporte TEF da Elgin via 11 99851-9559 (Whatsapp) ou [clique aqui](https://api.whatsapp.com/send/?phone=%2B5511998519559&text&type=phone_number&app_absent=0) e assim, o time verificará se há instabilidade validada pelo motor/integração TEF.
 
 ## 💬 O retorno "Modo inválido" é uma negação da adquirente?
 Não necessariamente. <br/>
@@ -49,7 +49,7 @@ O ponto focal neste caso é que, por vezes, o cartão utilizado é, de fato, da 
 Por exemplo: <br/>
 * Via PDV, a venda foi solicitada como `débito`.
 * O cliente possui um cartão `Maestro`, ou seja, `débito` com bin `505051`.
-* A adquirente liberou, via carga de tabelas, o bin `505051` como `crédito`.
+* A adquirente liberou, via carga de tabelas, o bin `505051` com modalidade `crédito`.
 
 Na tentativa de transação, será retornado "Modo inválido" devido a adquirente ter ter liberado, via carga de tabelas, o bin `505051` como modalidade `crédito`. Neste caso, o lojista deve entrar em contato com a adquirente e solicitar o ajuste.
 
