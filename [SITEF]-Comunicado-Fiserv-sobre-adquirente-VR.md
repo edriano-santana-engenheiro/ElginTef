@@ -1,6 +1,6 @@
 **Olá revenda Sitef Elgin**
 
-Compartilhamos aqui com vocês o comunicado enviado pela Fiserv através do portal do cliente, sobre as alterações no processamento de transações da bandeira VR:
+Compartilhamos aqui com vocês o comunicado enviado pela Fiserv sobre as alterações no processamento de transações da bandeira VR:
 
 
 >**A bandeira VR Benefícios, passou a processar todas as transações de voucher através de módulo próprio?**
