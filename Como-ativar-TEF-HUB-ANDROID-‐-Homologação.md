@@ -13,7 +13,7 @@ OBS: Caso você trabalhe com pinpad bluetooth, após parear ele com o seu dispos
 
 ![WhatsApp Image 2025-03-10 at 13 21 44 (1)](https://github.com/user-attachments/assets/4bd270ab-4ac0-4198-b421-bb4ebbe6280f)
 
-4º Ir no botão "ativar terminal", informar o cnpj para ativação **98.671.855/0001-49** e clicar em confirmar.
+4º Ir no botão "ativar terminal", informar o cnpj para ativação **52.556.578/0008-07** e clicar em confirmar.
 
 ![WhatsApp Image 2025-03-10 at 13 21 44](https://github.com/user-attachments/assets/513a848e-ef5b-4c0e-9dc9-750027eaa1bb)
 
