@@ -9,7 +9,7 @@ Via transações efetuadas por meio do TEF (PIX ou cartão), é recomendado que 
 
 📌**As situações mais comuns para tal estorno são:**
 
-## Quando utilizado TEF Hub
+## 🔹Quando utilizado TEF Hub
 
 As transações PIX iniciadas via TEFHub, por meio do Gerenciador Padrão TEF, possuem a opção "Cancelar", a qual cancela a operação TEF. <br/> 
 
@@ -33,7 +33,9 @@ Por exemplo, abaixo é demonstrado o tempo nos 209 segundos para o QRCode PIX se
 
 Instabilidade de comunicação do terminal (computador/totem e afins) com o TEF.
 
-## Quando utilizado SITEF Cloud
+Caso o QRCode PIX seja gerado, o consumidor efetue o pagamento da transação, porém devido instabilidade de comunicação do computador/terminal do cliente com o TEF, o consumidor possuir o comprovante gerado via o aplicativo do banco, contudo o comprovante TEF não ser gerado, não é recomendada a liberação do(s) produto(s). O estorno ocorrerá devido a autorizadora (PSP PIX) não ter confirmado a transação.
+
+## 🔸Quando utilizado SITEF Cloud
 
 ### 👇 1° ambiente:
 
