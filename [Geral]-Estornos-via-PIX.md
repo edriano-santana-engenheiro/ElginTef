@@ -17,8 +17,7 @@ As transações PIX iniciadas via TEFHub, por meio do Gerenciador Padrão TEF, p
 
 ### 👇 1° ambiente:
 
-A transação PIX pode ser estornada logo após o consumidor realizar o pagamento devido instabilidade de comunicação com a autorizadora (PSP PIX) e ação por parte do lojista/operador de caixa.
-O consumidor realiza o pagamento PIX, mostra/envia o comprovante gerado no aplicativo do banco ao lojista, então o lojista seleciona "Cancelar" devido o QRCode PIX ainda apresentar-se na tela do sistema de vendas e PINPad.
+A transação PIX pode ser estornada logo após o consumidor realizar o pagamento devido instabilidade de comunicação com a autorizadora (PSP PIX) e ação por parte do lojista/operador de caixa.<br/><br/> O consumidor realiza o pagamento PIX, mostra/envia o comprovante gerado no aplicativo do banco ao lojista, então o lojista seleciona "Cancelar" devido o QRCode PIX ainda apresentar-se na tela do sistema de vendas e PINPad.
 
 **Isto ocasiona o desfazimento/cancelamento, assim o estorno do valor do consumidor.**
 
