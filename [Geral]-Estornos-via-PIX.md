@@ -7,7 +7,7 @@
 
 Via transações efetuadas por meio do TEF (PIX ou cartão), é recomendado que o lojista libere o(s) produto(s) ao consumidor somente após a impressão do comprovante TEF. Este item demonstra que a autorizadora (PSP PIX) aprovou a transação e retornou ao TEF "OK".
 
-📌**As situações mais comuns para tal estorno são:**
+📌**As situações mais comuns para tais estornos são:**
 
 ## 🔹Quando utilizado TEF Hub
 
