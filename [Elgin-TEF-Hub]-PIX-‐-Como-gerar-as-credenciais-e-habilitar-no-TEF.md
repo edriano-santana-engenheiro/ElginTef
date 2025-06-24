@@ -4,10 +4,10 @@ Para realizar a inclusão do PIX quando utilizado TEF Hub ou  TEF Elgin, siga os
 
 ## 🖥 Resumo:
 
-* **[Pontos importantes a ter conhecimento](https://github.com/ElginDeveloperCommunity/TEF-Elgin/wiki/%5BElgin-TEF-Hub%5D-PIX-%E2%80%90-Como-gerar-as-credenciais-e-habilitar-no-TEF/_edit#%EF%B8%8F-importante)**
-* **[Manuais de criação das credenciais PIX no PSP](https://github.com/ElginDeveloperCommunity/TEF-Elgin/wiki/%5BElgin-TEF-Hub%5D-PIX-%E2%80%90-Como-gerar-as-credenciais-e-habilitar-no-TEF/_edit#-manuais-de-cria%C3%A7%C3%A3o-das-credenciais-pix-no-psp)**
-* **[Inclusão das credenciais PIX no pedido TEF](https://github.com/ElginDeveloperCommunity/TEF-Elgin/wiki/%5BElgin-TEF-Hub%5D-PIX-%E2%80%90-Como-gerar-as-credenciais-e-habilitar-no-TEF/_edit#-inclus%C3%A3o-das-credenciais-pix-no-pedido-tef)**
-* **[Aba para a anexação de arquivos](https://github.com/ElginDeveloperCommunity/TEF-Elgin/wiki/%5BElgin-TEF-Hub%5D-PIX-%E2%80%90-Como-gerar-as-credenciais-e-habilitar-no-TEF/_edit#%EF%B8%8F-aba-para-a-anexa%C3%A7%C3%A3o-de-arquivos)**
+* **[Pontos importantes a ter conhecimento](https://github.com/ElginDeveloperCommunity/TEF-Elgin/wiki/%5BElgin-TEF-Hub%5D-PIX-%E2%80%90-Como-gerar-as-credenciais-e-habilitar-no-TEF#%EF%B8%8F-importante)**
+* **[Manuais de criação das credenciais PIX no PSP](https://github.com/ElginDeveloperCommunity/TEF-Elgin/wiki/%5BElgin-TEF-Hub%5D-PIX-%E2%80%90-Como-gerar-as-credenciais-e-habilitar-no-TEF#-manuais-de-cria%C3%A7%C3%A3o-das-credenciais-pix-no-psp)**
+* **[Inclusão das credenciais PIX no pedido TEF](https://github.com/ElginDeveloperCommunity/TEF-Elgin/wiki/%5BElgin-TEF-Hub%5D-PIX-%E2%80%90-Como-gerar-as-credenciais-e-habilitar-no-TEF#-inclus%C3%A3o-das-credenciais-pix-no-pedido-tef)**
+* **[Aba para a anexação de arquivos](https://github.com/ElginDeveloperCommunity/TEF-Elgin/wiki/%5BElgin-TEF-Hub%5D-PIX-%E2%80%90-Como-gerar-as-credenciais-e-habilitar-no-TEF#%EF%B8%8F-aba-para-a-anexa%C3%A7%C3%A3o-de-arquivos)**
 
 ## 🔊 Explicação via vídeo
 Caso desejar verificar o procedimento via vídeo, segue:
