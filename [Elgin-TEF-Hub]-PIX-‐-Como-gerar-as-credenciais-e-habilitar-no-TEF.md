@@ -73,7 +73,7 @@ Feito isso, informe as demais credenciais PIX na aba Histórico do pedido TEF. <
 **Caso o PSP PIX do cliente seja PagSeguro/PagBank**, além das credenciais PIX: Chave PIX, Client ID e Client Secret, também há dois certificados. Um com extensão .pem e o outro com extensão .key. <br/> Segue exemplo:<br/>
 ![image](https://github.com/user-attachments/assets/26ee4035-95fa-42a8-86c2-a49a12356d3d)
 
-Via o pedido TEF do cliente, após realizar o procedimento descrito em [Manuais de criação das credenciais PIX no PSP](https://github.com/ElginDeveloperCommunity/TEF-Elgin/wiki/%5BElgin-TEF-Hub%5D-PIX-%E2%80%90-Como-gerar-as-credenciais-e-habilitar-no-TEF#manuais-de-cria%C3%A7%C3%A3o-das-credenciais-pix-no-psp), siga até a aba "Arquivos", anexe ambos certificados, compactados em .zip, e salve o pedido TEF.
+Via o pedido TEF do cliente, após realizar o procedimento descrito em [Manuais de criação das credenciais PIX no PSP](https://github.com/ElginDeveloperCommunity/TEF-Elgin/wiki/%5BElgin-TEF-Hub%5D-PIX-%E2%80%90-Como-gerar-as-credenciais-e-habilitar-no-TEF#-manuais-de-cria%C3%A7%C3%A3o-das-credenciais-pix-no-psp), siga até a aba "Arquivos", anexe ambos certificados, compactados em .zip, e salve o pedido TEF.
 
 ![image](https://github.com/user-attachments/assets/f70cc877-4b02-4f26-9f63-1598b157b8ec)
 
