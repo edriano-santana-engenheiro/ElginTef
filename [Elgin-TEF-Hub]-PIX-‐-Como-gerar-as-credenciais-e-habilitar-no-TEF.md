@@ -12,7 +12,7 @@ Para realizar a inclusão do PIX quando utilizado TEF Hub ou  TEF Elgin, siga os
 ## 🔊 Explicação via vídeo
 Caso desejar verificar o procedimento via vídeo, segue:
 
-[![Inclusão PIX TEF Hub](https://github.com/user-attachments/assets/499bac10-0e7d-412b-b113-fd729a675a69)](https://elginbrasil-my.sharepoint.com/:v:/g/personal/patrick_santos_elgin_com_br1/Ec6upfJyxcxBhPKRyK6kIZAB7xojAt6RQ7hOAmNZY_fkJg?e=LVCNCK&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D "Inclusão PIX TEF Hub")
+[![Inclusão PIX TEF Hub](https://github.com/user-attachments/assets/499bac10-0e7d-412b-b113-fd729a675a69)](https://youtu.be/HIwehNeeNqY "Inclusão PIX TEF Hub")
 
 ## ⚠️ Importante:
 
