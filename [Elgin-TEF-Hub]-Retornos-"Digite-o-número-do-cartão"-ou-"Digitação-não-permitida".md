@@ -3,9 +3,9 @@ Olá parceiro TEF Hub!
 **Utiliza TEF Hub e está com o retorno "Digite o número do cartão" ou "Digitação não permitida" ao iniciar venda via TEF?<br/>**
 Verifique a comunicação do PIN-Pad com o computador via Gerenciador de dispositivos ou aplicativo teste da fornecedora do equipamento.
 
-No vídeo abaixo ou [clicando aqui](https://elginbrasil-my.sharepoint.com/:v:/g/personal/patrick_santos_elgin_com_br1/EYjjiViJiJ1GnidawHtz3XsB82fJPiSA2vgYb8JQ6js_Sw?e=fWaTcU&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) é demonstrada a causa e um dos modos de ajuste de ambos os retornos.
+No vídeo abaixo ou [clicando aqui](https://youtu.be/tqHweL9Qmn8) é demonstrada a causa e um dos modos de ajuste de ambos os retornos.
 
-[![Comunicacao_PIN-Pad](https://github.com/user-attachments/assets/499bac10-0e7d-412b-b113-fd729a675a69)](https://elginbrasil-my.sharepoint.com/:v:/g/personal/patrick_santos_elgin_com_br1/EYjjiViJiJ1GnidawHtz3XsB82fJPiSA2vgYb8JQ6js_Sw?e=fWaTcU&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D "Digite o número do cartão e Digitação não permitida")
+[![Comunicacao_PIN-Pad](https://github.com/user-attachments/assets/499bac10-0e7d-412b-b113-fd729a675a69)](https://youtu.be/tqHweL9Qmn8 "Digite o número do cartão e Digitação não permitida")
 
 ### Observações importantes:
 * Na instalação do driver Gertec no PIN-Pad PPC930, as opções 'Driver' e 'Serial Manager' devem ser selecionadas:<br/>
