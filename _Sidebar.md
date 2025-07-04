@@ -1,1 +1,1 @@
-Obrigado!
+👋 Bem vindo a Wiki TEF da Elgin!
