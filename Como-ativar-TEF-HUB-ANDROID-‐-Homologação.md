@@ -24,7 +24,7 @@ OBS: Caso você trabalhe com pinpad bluetooth, após parear ele com o seu dispos
 ![concluido](https://github.com/user-attachments/assets/eab90e2e-f96f-4506-9d46-eb5a448ab478)
 
 **Configuração concluída com sucesso!**
-Apos ativação irá aparecer um numero de terminal a qual foi associado. Entre em contato com o suporte Integração da Elgin para passar o numero de terminal para liberação. 
+Apos ativação entre em contato com o suporte integração para liberar o seu ambiente para teste.
 
 
 
