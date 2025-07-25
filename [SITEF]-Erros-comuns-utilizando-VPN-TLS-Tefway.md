@@ -1,6 +1,9 @@
-**Olá parceiro TEF Elgin!**<br/>
-
-Via SITEF Cloud (com VPN Tefway) é retornado "Sem conexão Servidor" ao iniciar funções transacionais ou administrativas? Verifique os itens abaixo:
+**Olá parceiro TEF Elgin!**<br/>  
+Abaixo, estão os erros mais comuns ao utilizar a VPN ou TLS da TEFWay com SITEF Cloud:
+<br/>  
+<br/>  
+# 1 - "Sem conexão Servidor"  
+Via SITEF Cloud (com VPN ou TLS Tefway) é retornado "Sem conexão Servidor" ao iniciar funções transacionais ou administrativas? Verifique os itens abaixo:
 
 ## Liberação de portas e URLs
 
@@ -57,7 +60,16 @@ Caso não tenha acesso ao portal do cliente SITEF, entre em contato com o suport
 
 Caso o cliente já utilizasse SITEF, porém via outra integradora (não sendo Elgin), certifique-se de que a VPN instalada por essa outra integradora foi desinstalada do computador.<br/>Para teste, pare o serviço GSurfRSA Listener, citado no item 1.2 do tópico [a seguir](https://github.com/ElginDeveloperCommunity/TEF-Elgin/wiki/%5BSITEF%5D-%22Sem-conexao-Servidor%22-utilizando-GSurf/_edit#verifica%C3%A7%C3%A3o-da-conectividade-da-vpn) e assim, envie o comando telnet. O retorno não deve ser OK, ou seja, tela preta.<br/>
 Caso seja, significa que outra VPN está utilizando a rota 127.0.0.1 4096. Desinstale-a.
+<br/>  
+<br/>  
+# 2 - Erros "Liberar pelo portal" ou "Duplicado"  
 
+Quando se tratam de conexões TLS, o correto é sempre desinstalar a conexão antiga antes de reativa-la no novo terminal.  
+Caso esse passo não seja executado, ocorrerão os erros acima, em virtude do mecanismo de segurança que impede o uso da mesma conexão simultaneamente em dois terminais.   
+>[!WARNING]
+>Não existe correção paliativa neste caso. É necessário acionar o suporte TEF Elgin nos contatos abaixo.
+<br/>  
+  
 ## Contato com o suporte TEF Elgin
 
 Caso os itens acima tenham sido validados, porém o problema persiste, favor:
