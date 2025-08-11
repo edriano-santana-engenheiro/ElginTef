@@ -1,6 +1,6 @@
 ## Olá parceiro de software e revenda TEF Elgin!
 
-💬 Realizou uma transação via TEF Hub as 12:00h, por exemplo, e via portal de transações (https://elgin.aditum.com.br/) ela é apresentada com o horário 130:00h ou mais? Sem problemas, realize a atualização do pacote Elgin TEF Hub para a versão disponível no Github Elgin.
+💬 Realizou uma transação via TEF Hub às 12:00h, por exemplo, e via portal de transações (https://elgin.aditum.com.br/) ela é apresentada com o horário 13:00h ou mais? <br/> Sem problemas, realize a atualização do pacote Elgin TEF Hub para a versão disponível no Github Elgin.
 
 ## 📌Download via o portal Github Elgin 
 
