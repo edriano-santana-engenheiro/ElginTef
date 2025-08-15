@@ -3,7 +3,7 @@
 
 **1.** Foi disponibilizada no portal de pedidos, uma ferramenta para gerar novas VPNs, conforme abaixo:  
 
-<img width="2682" height="765" alt="image" src="https://github.com/user-attachments/assets/b0bea89e-e237-4be8-b851-9f1b9e52e10c" />
+<img src="https://github.com/user-attachments/assets/b0bea89e-e237-4be8-b851-9f1b9e52e10c" />
 
 **2.** Basta clicar em **RECRIAR VPN**; confirmar a mensagem abaixo:  
 
