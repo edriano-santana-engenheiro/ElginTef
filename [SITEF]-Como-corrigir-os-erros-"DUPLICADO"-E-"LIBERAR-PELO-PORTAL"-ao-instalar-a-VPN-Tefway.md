@@ -31,7 +31,7 @@ Foi disponibilizada no portal de pedidos, uma ferramenta para gerar novas VPNs, 
 
 5. Com a chave de instalação disponível, basta realizar a instalação:  
 <br/>
-<br/>
+
 <img src="https://github.com/user-attachments/assets/a67a4dd4-7718-4705-b758-ca416bb0c46d" /> 
 <br/>
 <br/>
