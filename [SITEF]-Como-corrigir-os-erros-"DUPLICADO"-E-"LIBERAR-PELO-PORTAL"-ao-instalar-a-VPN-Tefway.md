@@ -20,4 +20,11 @@
 
 **5.** Com a chave de instalação disponível, basta realizar a instalação:
 
-<img width="1697" height="761" alt="image" src="https://github.com/user-attachments/assets/a67a4dd4-7718-4705-b758-ca416bb0c46d" />
+<img width="1697" height="761" alt="image" src="https://github.com/user-attachments/assets/a67a4dd4-7718-4705-b758-ca416bb0c46d" /> <br/><br/><br/>
+Qualquer dúvida, estamos à disposição para ajudar no suporte, clicando [aqui](https://api.whatsapp.com/send/?phone=%2B5511998519559&text&type=phone_number&app_absent=0)
+
+Abraço e até a próxima.<br/>
+Equipe TEF Hub
+
+***
+
