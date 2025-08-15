@@ -1,6 +1,6 @@
-#### Como corrigir os erros "DUPLICADO" E "LIBERAR PELO PORTAL", ao instalar a VPN Tefway?
+#### Como corrigir os erros "DUPLICADO" E "LIBERAR PELO PORTAL", ao instalar a VPN Tefway ❓ 
 <br/>
-Foi disponibilizada no portal de pedidos, uma ferramenta para gerar novas VPNs, conforme abaixo:  
+**Foi disponibilizada no portal de pedidos, uma ferramenta para gerar novas VPNs, conforme abaixo:  
 <br/>
 <br/>
 <img src="https://github.com/user-attachments/assets/b0bea89e-e237-4be8-b851-9f1b9e52e10c" />
@@ -15,21 +15,21 @@ Foi disponibilizada no portal de pedidos, uma ferramenta para gerar novas VPNs, 
 <br/>
 <br/>
 
-3. Aguarde alguns segundos, até que o portal exiba a mensagem abaixo. Após 5 minutos recarregue a página, de modo que será criada uma nova VPN:  
+2. Aguarde alguns segundos, até que o portal exiba a mensagem abaixo. Após 5 minutos recarregue a página, de modo que será criada uma nova VPN:  
 <br/>
 <img src="https://github.com/user-attachments/assets/6cb3581d-3fa4-430e-9839-8f8512229ced" />
 <br/>
 <br/>
 <br/>
 
-4. Feito isso, basta clicar em **RESETAR VPN**, para obter uma nova chave de instalação.  
+3. Feito isso, basta clicar em **RESETAR VPN**, para obter uma nova chave de instalação.  
 <br/>
 <img src="https://github.com/user-attachments/assets/45d885bc-e433-4122-a4f3-c199292fb39d" />
 <br/>
 <br/>
 <br/>
 
-5. Com a chave de instalação disponível, basta realizar a instalação:  
+4. Com a chave de instalação disponível, basta realizar a instalação:  
 <br/>
 
 <img src="https://github.com/user-attachments/assets/a67a4dd4-7718-4705-b758-ca416bb0c46d" /> 
