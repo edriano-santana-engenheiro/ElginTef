@@ -1,4 +1,4 @@
-#### Como corrigir os erros "DUPLICADO" E "LIBERAR PELO PORTAL", ao instalar a VPN Tefway ❓ 
+### Como corrigir os erros "DUPLICADO" E "LIBERAR PELO PORTAL", ao instalar a VPN Tefway ❓ 
 <br/>
 Foi disponibilizada no portal de pedidos, uma ferramenta para gerar novas VPNs, conforme abaixo:  
 <br/>
