@@ -3,28 +3,28 @@
 Foi disponibilizada no portal de pedidos, uma ferramenta para gerar novas VPNs, conforme abaixo:  
 <br/>
 <br/>
-<img src="https://github.com/user-attachments/assets/b0bea89e-e237-4be8-b851-9f1b9e52e10c" />
+<img src="https://github.com/user-attachments/assets/8fb96358-0425-4418-aa7d-611e6dbd63cd" />
 <br/>
 <br/>
 <br/>
 
 1. Clique em **RECRIAR VPN**, confirmando a mensagem abaixo:  
 <br/>
-<img src="https://github.com/user-attachments/assets/99431cba-67dd-466b-b113-480545108532" />
+<img src="https://github.com/user-attachments/assets/915b0ca8-8d23-48f0-8b59-37f896917988"/>
 <br/>
 <br/>
 <br/>
 
 2. Aguarde alguns segundos, até que o portal exiba a mensagem abaixo. Após 5 minutos recarregue a página, de modo que será criada uma nova VPN:  
 <br/>
-<img src="https://github.com/user-attachments/assets/6cb3581d-3fa4-430e-9839-8f8512229ced" />
+<img src="https://github.com/user-attachments/assets/82baa6c2-d4cd-4bee-88b0-b5520972151e"/>
 <br/>
 <br/>
 <br/>
 
 3. Feito isso, basta clicar em **RESETAR VPN**, para obter uma nova chave de instalação.  
 <br/>
-<img src="https://github.com/user-attachments/assets/45d885bc-e433-4122-a4f3-c199292fb39d" />
+<img src="https://github.com/user-attachments/assets/f2408676-ade6-4ede-bed1-879bfa82d2b1" />
 <br/>
 <br/>
 <br/>
@@ -32,7 +32,7 @@ Foi disponibilizada no portal de pedidos, uma ferramenta para gerar novas VPNs, 
 4. Com a chave de instalação disponível, basta realizar a instalação:  
 <br/>
 
-<img src="https://github.com/user-attachments/assets/a67a4dd4-7718-4705-b758-ca416bb0c46d" /> 
+<img src="https://github.com/user-attachments/assets/3e63e68b-3d31-4b91-b52b-41e7d58b18f4" /> 
 <br/>
 <br/>
 <br/>
