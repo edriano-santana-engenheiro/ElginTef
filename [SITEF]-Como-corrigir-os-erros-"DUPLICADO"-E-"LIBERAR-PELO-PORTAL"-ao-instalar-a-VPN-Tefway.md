@@ -10,21 +10,21 @@ Ao tentar instalar a VPN TEFWAY e lhe retornado "DUPLICADO" ou "LIBERAR PELO POR
 
 ###  1️⃣ Recriando a VPN
 Clique em **RECRIAR VPN**, confirmando a mensagem abaixo:  
-![image](https://github.com/user-attachments/assets/915b0ca8-8d23-48f0-8b59-37f896917988)
+![image](https://github.com/user-attachments/assets/78970d75-2814-44bd-b09a-6cdda8edcd74)
+
 
 ### 2️⃣ Aguarde a recriação
 Aguarde alguns segundos, até que o portal exiba a mensagem abaixo. <br/>
 Após 5 minutos recarregue a página, de modo que será criada uma nova VPN:
-![image](https://github.com/user-attachments/assets/82baa6c2-d4cd-4bee-88b0-b5520972151e)
+![image](https://github.com/user-attachments/assets/cc8f2fb6-f97e-4d14-95d6-3e38d92db5f2)
 
 ### 3️⃣ Resetando a VPN
 Feito isso, basta clicar em **RESETAR VPN**, para obter uma nova chave de instalação.
-![image](https://github.com/user-attachments/assets/f2408676-ade6-4ede-bed1-879bfa82d2b1)
+![image](https://github.com/user-attachments/assets/49d1fe48-5b78-4d20-bb33-95592c074f3f)
 
 ### 4️⃣ VPN disponível para instalação
-Com a chave de instalação disponível, basta realizar a instalação:  
-
-![image](https://github.com/user-attachments/assets/3e63e68b-3d31-4b91-b52b-41e7d58b18f4)
+Com a chave de instalação disponível, basta realizar a instalação:
+![image](https://github.com/user-attachments/assets/88358572-661e-4759-aaa9-fc0c0878247e)
 
 Qualquer dúvida, estamos à disposição para ajudar no suporte, clicando [aqui](https://api.whatsapp.com/send/?phone=%2B5511998519559&text&type=phone_number&app_absent=0)
 <br/>
