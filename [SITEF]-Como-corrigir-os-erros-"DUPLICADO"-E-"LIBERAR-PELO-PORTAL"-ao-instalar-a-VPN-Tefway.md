@@ -15,11 +15,19 @@ Clique em **RECRIAR VPN**, confirmando a mensagem abaixo:
 
 ### 2️⃣ Aguarde a recriação
 Aguarde alguns segundos, até que o portal exiba a mensagem abaixo. <br/>
-Após 5 minutos recarregue a página, de modo que será criada uma nova VPN:
+Após 5 minutos recarregue a página, de modo que será criada uma nova VPN.
+
+> [!NOTE]  
+> A numeração final da VPN é recriada avançando a numeração inicial. Por exemplo: "elgin-07023429000143-1" será recriada com a próxima numeração ""elgin-07023429000143-2". Veja a seguir:
+
 ![image](https://github.com/user-attachments/assets/cc8f2fb6-f97e-4d14-95d6-3e38d92db5f2)
 
 ### 3️⃣ Resetando a VPN
 Feito isso, basta clicar em **RESETAR VPN**, para obter uma nova chave de instalação.
+
+> [!NOTE]  
+> Perceba que a VPN alterou para o nome "elgin-07023429000143-2". Veja a seguir:
+
 ![image](https://github.com/user-attachments/assets/49d1fe48-5b78-4d20-bb33-95592c074f3f)
 
 ### 4️⃣ VPN disponível para instalação
