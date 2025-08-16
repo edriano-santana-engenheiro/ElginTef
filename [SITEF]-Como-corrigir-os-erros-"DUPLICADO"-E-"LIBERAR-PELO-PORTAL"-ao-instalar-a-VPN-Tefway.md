@@ -1,6 +1,6 @@
 ## Olá parceiro de software e revenda TEF Elgin!
 
-Ao tentar instalar a VPN TEFWAY e lhe retornado "DUPLICADO" ou "LIBERAR PELO PORTAL"❓ <br/> Sem problemas, siga o tutorial. 
+Ao tentar instalar a VPN TEFWAY é retornado "DUPLICADO" ou "LIBERAR PELO PORTAL"❓ <br/> Sem problemas, siga o tutorial. 
 <br/><br/>
 ❗ Foi disponibilizada no portal de pedidos, uma ferramenta para gerar novas VPNs, conforme abaixo. 
 <br/>
@@ -38,4 +38,5 @@ Qualquer dúvida, estamos à disposição para ajudar no suporte, clicando [aqui
 <br/>
 
 Abraço e até a próxima.<br/>
+Rafael Pessoa <br/>
 Equipe TEF Hub
