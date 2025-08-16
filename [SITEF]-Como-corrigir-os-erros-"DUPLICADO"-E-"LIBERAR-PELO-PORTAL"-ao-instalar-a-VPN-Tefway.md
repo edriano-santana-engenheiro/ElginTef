@@ -6,7 +6,7 @@ Ao tentar instalar a VPN TEFWAY e lhe retornado "DUPLICADO" ou "LIBERAR PELO POR
 <br/>
 
 ## ✏️ Procedimento 
-![image](https://github.com/user-attachments/assets/8fb96358-0425-4418-aa7d-611e6dbd63cd)
+![image](https://github.com/user-attachments/assets/4d1d81cd-8396-4539-91a9-abee42c959fc)
 
 ###  1️⃣ Recriando a VPN
 Clique em **RECRIAR VPN**, confirmando a mensagem abaixo:  
