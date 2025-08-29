@@ -22,11 +22,11 @@
 **PORTAS:**
  | Porta/Protocolo |
  |-----------------|
- | > 443/UDP       |
- | > 443/TCP       |
- | > 55844/TCP     |
- | > 55845/TCP     |
- | > 53/UDP        |
+ |  443/UDP       |
+ |  443/TCP       |
+ |  55844/TCP     |
+ |  55845/TCP     |
+ |  53/UDP        |
 
 **Distribuições Homologadas**
 
@@ -48,9 +48,17 @@ CentOS | x64 | 7 | /etc/machine-id | 2.14
 * >     sudo su
 
 
+<img src="https://github.com/user-attachments/assets/a80c81b1-6e63-4acd-b124-4109286ef1d9" />
+
+
+
 ### 2️⃣  - Criar o diretório gsurf para os arquivos e alterar para ele:
 
 * >     mkdir /gsurf && cd /gsurf
+<img src="https://github.com/user-attachments/assets/b3fca47c-85d7-4639-922c-761101654086" />
+
+
+
 
 
 ### 3️⃣  - Instalar a versão do GSClient desejada dentro da pasta gsurf especificando o link:
@@ -61,6 +69,11 @@ CentOS | x64 | 7 | /etc/machine-id | 2.14
 
 * >     unzip 'NOME DO ARQUIVO'
 
+<img src="https://github.com/user-attachments/assets/fece764b-273d-4008-8785-4f822306f4f2" />
+
+
+
+
 ### 5️⃣    - Copiar a libGSurfRSA.so para as pastas lib do Linux:
 
 * >     cp /gsurf/libGSurfRSA.so /lib && cp /gsurf/libGSurfRSA.so /usr/lib
@@ -69,6 +82,7 @@ CentOS | x64 | 7 | /etc/machine-id | 2.14
 
 * >     chmod +x /gsurf/*
 
+<img src="https://github.com/user-attachments/assets/c0289f42-3f17-4122-b706-b23d65e9fe7a" />
 
 ***
 
@@ -87,6 +101,11 @@ CentOS | x64 | 7 | /etc/machine-id | 2.14
 ### 4️⃣  - No campo OTP digite o código de 10 números localizado dentro do portal.
 
 ### ‼️ No final deverá ocorrer a mensagem Instalação do certificado efetuada com sucesso.
+
+
+<img src="https://github.com/user-attachments/assets/3b607324-bc47-4d6d-aa65-43f4c3c56de8" />  
+
+
 
 Os arquivos do certificado são instalados em /usr/gsurf, sendo eles:
 
