@@ -30,8 +30,6 @@ Para habilitar seu cliente, basta incluir o lógico na afiliação **"Cardse-Con
 #### ⚠️ Importante: embora esteja na mesma área do terminal, não se trata de uma transação PIX. É um QR Code exclusivo do app do cartão, com validação própria e senha do usuário.  
 
 
-Qualquer dúvida, estamos à disposição para ajudar no suporte, clicando [aqui](https://api.whatsapp.com/send/?phone=%2B5511998519559&text&type=phone_number&app_absent=0)
-<br/>
 
 Abraço e até a próxima.<br/>
 Rafael Pessoa <br/>
