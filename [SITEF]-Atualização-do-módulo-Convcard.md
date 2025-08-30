@@ -26,7 +26,8 @@ Para habilitar seu cliente, basta incluir o lógico na afiliação **"Cardse-Con
 4️⃣ A automação exibirá um QR Code.  
 
 5️⃣ O cliente aponta a cãmera do celular, autoriza o pagamento no app e pronto — transaçáo concluída.
-Importante: embora esteja na mesma área do terminal, não se trata de uma transação PIX. É um QR Code exclusivo do app do cartão, com validação própria e senha do usuário.  
+
+#### ⚠️ Importante: embora esteja na mesma área do terminal, não se trata de uma transação PIX. É um QR Code exclusivo do app do cartão, com validação própria e senha do usuário.  
 
 
 Qualquer dúvida, estamos à disposição para ajudar no suporte, clicando [aqui](https://api.whatsapp.com/send/?phone=%2B5511998519559&text&type=phone_number&app_absent=0)
