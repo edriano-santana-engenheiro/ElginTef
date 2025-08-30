@@ -34,6 +34,6 @@ Qualquer dúvida, estamos à disposição para ajudar no suporte, clicando [aqui
 <br/>
 
 Abraço e até a próxima.<br/>
-Marlon Muniz <br/>
+Rafael Pessoa <br/>
 Equipe TEF Hub
 
