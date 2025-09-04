@@ -8,7 +8,7 @@ Aqui lhe responderemos esta e outras dúvidas.
 > [!NOTE]  
 > A Nota Técnica 2025.001 v.1.0.2 e outras encontram-se publicadas no [Portal Nacional da Nota Fiscal Eletrônica](https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=).
 
-## ℹ️ Retornos TEF Hub
+## 📝 Retornos TEF Hub
 
 Após a transação TEF ser efetuada com sucesso, diversas informações da transação são retornadas ao sistema de vendas, como: 
 * 010-002 (nome da bandeira do cartão)
@@ -25,15 +25,17 @@ Entre outros campos apresentados na documentação E1 TEF ([Clique aqui para ver
 
 A tabela de bandeiras de cartões crédito e débito publicada no Portal Nacional da Nota Fiscal Eletrônica ([para download clique aqui](https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=HoyGo5PttVk=)), apresenta inicialmente os três códigos e bandeiras:
 
-> Tabela 1
+🔹 Tabela 1:
+
 |     Código    |    Bandeira      |
 | ------------- | ---------------- |
 | 01            |       Visa       |
 | 02            |    Mastercard    |
 | 03            | American Express |
 
-
 Via TEFHub, as mesmas bandeiras retornam os códigos abaixo. [Para download clique aqui.](https://github.com/user-attachments/files/22146634/Oficial_Bandeiras.e.codigos.de.bandeiras.TEFHub.pdf)
+
+🔹 Tabela 2:
 
 |     Código    |      Tipo        |    Bandeira      |
 | ------------- |      :---:       | ---------------- |
@@ -46,8 +48,31 @@ Via TEFHub, as mesmas bandeiras retornam os códigos abaixo. [Para download cliq
 | 00004         |      Crédito     | American Express |
 | 10267         |      Voucher     | American Express |
 
-## ℹ️ Aplicando o campo <tBand> no XML NF-e com base no retorno do TEF
+## ✅ Aplicando o campo <tBand> no XML NF-e com base no retorno do TEF
 
-Considerando 
+###  Método 1️⃣ (com base no campo 010-003):
 
+Tendo como base a tabela 2 (tabela Elgin) informada no item acima, após a transação TEF ser realizada, o sistema de vendas deve capturar o valor da chave `010-003` e realizar o DE->PARA a tabela 1 (tabela publicada no Portal Nacional da Nota Fiscal Eletrônica).<br/><br/>
+
+➡️🎯Exemplificando:
+
+Uma transação via TEF foi efetuada utilizando o cartão VISA débito e o valor "20002" foi retornado, por meio da chave `010-003`, ao sistema de vendas. <br/><br/>
+No processo de criação do XML NF-e, o sistema de vendas deve capturar esta informação (20002), verificar que a mesma trata-se de uma transação VISA débito (baseado na documentação Elgin - [clique aqui para realizar o download](https://github.com/user-attachments/files/22146634/Oficial_Bandeiras.e.codigos.de.bandeiras.TEFHub.pdf)) e informar o valor "01", visto que este corresponde à bandeira VISA na tabela SEFAZ.
+
+### Método 2️⃣ (com base no campo 010-002):
+
+O sistema de vendas captura o valor retornado na chave `010-002`, a qual refere-se ao nome da bandeira do cartão e assim, informa o valor da bandeira, seguindo a planilha de códigos de bandeiras de cartões débito e crédito publicada no Portal Nacional da Nota Fiscal Eletrônica, no campo `<tBand>`.
+<br/><br/>
+
+➡️🎯Exemplificando:
+
+Uma transação via TEF foi efetuada utilizando o cartão VISA débito e o TEF retornou o valor "VISA" por meio da chave `010-002`.
+<br/><br/>
+No processo de criação do XML NF-e, o sistema de vendas captura esta informação (VISA) e no campo `<tBand>`, do XML, informa o valor "01", visto que este valor corresponde à bandeira VISA de acordo com a planilha de códigos de bandeiras de cartões débito e crédito publicada no Portal Nacional da Nota Fiscal Eletrônica.
+
+Caso tenha qualquer dúvida, procure a equipe de suporte TEF no WhatsApp: https://linktr.ee/elgin_meios_de_pagamento <br/><br/>
+
+Até a próxima!<br/><br/>
+Patrick Santos,<br/>
+Elgin TEF HUB
 
