@@ -80,9 +80,8 @@ O sistema de vendas captura o valor retornado na chave `nomeBandeira`, a qual re
 Uma transação via TEF foi efetuada utilizando o cartão VISA débito e o TEF retornou o valor "VISA" por meio do campo `nomeBandeira`.
 <br/><br/>
 No processo de criação do XML NF-e, o sistema de vendas captura esta informação (VISA) e no campo `<tBand>`, do XML, informa o valor "01", visto que este valor corresponde à bandeira VISA de acordo com a planilha de códigos de bandeiras de cartões débito e crédito publicada no Portal Nacional da Nota Fiscal Eletrônica.
-
+<br/><br/>
 Caso tenha qualquer dúvida, procure a equipe de suporte TEF no WhatsApp: https://linktr.ee/elgin_meios_de_pagamento <br/><br/>
-
 Até a próxima!<br/><br/>
 Patrick Santos,<br/>
 Elgin TEF HUB
