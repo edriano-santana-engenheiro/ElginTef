@@ -50,7 +50,7 @@ Via TEFHub, as mesmas bandeiras retornam os códigos abaixo. [Para download cliq
 
 ## ✅ Aplicando o campo <tBand> no XML NF-e com base no retorno do TEF
 
-###  Método 1️⃣ (com base no campo 010-003):
+###  Método 1️⃣ - Troca de arquivos (com base no campo 010-003):
 
 Tendo como base a tabela 2 (tabela Elgin) informada no item acima, após a transação TEF ser realizada, o sistema de vendas deve capturar o valor da chave `010-003` e realizar o DE->PARA a tabela 1 (tabela publicada no Portal Nacional da Nota Fiscal Eletrônica).<br/><br/>
 
@@ -59,7 +59,7 @@ Tendo como base a tabela 2 (tabela Elgin) informada no item acima, após a trans
 Uma transação via TEF foi efetuada utilizando o cartão VISA débito e o valor "20002" foi retornado, por meio da chave `010-003`, ao sistema de vendas. <br/><br/>
 No processo de criação do XML NF-e, o sistema de vendas deve capturar esta informação (20002), verificar que a mesma trata-se de uma transação VISA débito (baseado na documentação Elgin - [clique aqui para realizar o download](https://github.com/user-attachments/files/22146634/Oficial_Bandeiras.e.codigos.de.bandeiras.TEFHub.pdf)) e informar o valor "01", visto que este corresponde à bandeira VISA na tabela SEFAZ.
 
-### Método 2️⃣ (com base no campo 010-002):
+### Método 2️⃣ - Troca de arquivos (com base no campo 010-002): 
 
 O sistema de vendas captura o valor retornado na chave `010-002`, a qual refere-se ao nome da bandeira do cartão e assim, informa o valor da bandeira, seguindo a planilha de códigos de bandeiras de cartões débito e crédito publicada no Portal Nacional da Nota Fiscal Eletrônica, no campo `<tBand>`.
 <br/><br/>
@@ -67,6 +67,17 @@ O sistema de vendas captura o valor retornado na chave `010-002`, a qual refere-
 ➡️🎯Exemplificando:
 
 Uma transação via TEF foi efetuada utilizando o cartão VISA débito e o TEF retornou o valor "VISA" por meio da chave `010-002`.
+<br/><br/>
+No processo de criação do XML NF-e, o sistema de vendas captura esta informação (VISA) e no campo `<tBand>`, do XML, informa o valor "01", visto que este valor corresponde à bandeira VISA de acordo com a planilha de códigos de bandeiras de cartões débito e crédito publicada no Portal Nacional da Nota Fiscal Eletrônica.
+
+### Método 3️⃣ - Biblioteca (com base no campo nomeBandeira): 
+
+O sistema de vendas captura o valor retornado na chave `nomeBandeira`, a qual refere-se ao nome da bandeira do cartão e assim, informa o valor da bandeira, seguindo a planilha de códigos de bandeiras de cartões débito e crédito publicada no Portal Nacional da Nota Fiscal Eletrônica, no campo `<tBand>`.
+<br/><br/>
+
+➡️🎯Exemplificando:
+
+Uma transação via TEF foi efetuada utilizando o cartão VISA débito e o TEF retornou o valor "VISA" por meio do campo `nomeBandeira`.
 <br/><br/>
 No processo de criação do XML NF-e, o sistema de vendas captura esta informação (VISA) e no campo `<tBand>`, do XML, informa o valor "01", visto que este valor corresponde à bandeira VISA de acordo com a planilha de códigos de bandeiras de cartões débito e crédito publicada no Portal Nacional da Nota Fiscal Eletrônica.
 
