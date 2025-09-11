@@ -18,7 +18,7 @@ Aguarde alguns segundos, até que o portal exiba a mensagem abaixo. <br/>
 Após 5 minutos recarregue a página, de modo que será criada uma nova VPN.
 
 > [!NOTE]  
-> A numeração final da VPN é recriada avançando a numeração inicial. Por exemplo: "elgin-07023429000143-1" será recriada com a próxima numeração ""elgin-07023429000143-2". Veja a seguir:
+> A numeração final da VPN é recriada avançando a numeração inicial. Por exemplo: "elgin-07023429000143-1" será recriada com a próxima numeração disponível "elgin-07023429000143-2". Veja a seguir:
 
 ![image](https://github.com/user-attachments/assets/cc8f2fb6-f97e-4d14-95d6-3e38d92db5f2)
 
