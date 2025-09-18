@@ -33,7 +33,11 @@ Por exemplo, abaixo é demonstrado o tempo nos 209 segundos para o QRCode PIX se
 
 Instabilidade de comunicação do terminal (computador/totem e afins) com o TEF.
 
-Caso o QRCode PIX seja gerado, o consumidor efetue o pagamento da transação, porém devido instabilidade de comunicação do computador/terminal do cliente com o TEF, o consumidor possuir o comprovante gerado via o aplicativo do banco, contudo o comprovante TEF não ser gerado, não é recomendada a liberação do(s) produto(s). O estorno ocorrerá devido a autorizadora (PSP PIX) não ter confirmado a transação.
+Caso o QRCode PIX seja gerado e o consumidor efetue o pagamento, porém o comprovante TEF não seja gerado/impresso, não é recomendada a liberação do(s) produto(s) ao consumidor devido a adquirente não ter confirmado a efetivação da transação. <br/>
+
+Nestes casos, a adquirente pode debitar o valor do consumidor, assim o valor sendo apresentado debitado do extrato dele, porém, considerando que a adquirente não gerou o comprovante TEF, não é recomendada a liberação do(s) produto(s) devido o estorno/desfazimento ocorrer posteriormente. <br/>
+
+⚠️ O estorno ocorrerá devido a autorizadora (PSP PIX) não ter confirmado a transação.<br/>
 
 ## 🔸Quando utilizado SITEF Cloud
 
