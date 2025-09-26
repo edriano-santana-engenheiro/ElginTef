@@ -1,4 +1,4 @@
-1º Fazer o download do pacote que corresponde com a arquitetura do seu sistema operacional, atraves desse link: 
+1º Fazer o download do pacote que corresponde com a arquitetura do seu sistema operacional, atraves desse link: https://github.com/ElginDeveloperCommunity/TEF-Elgin/tree/master/ELGIN%20TEF%20HUB/Instaladores%20Linux
 
 2º Descompactar o arquivo .TAR, você pode utilizar o comando:
 
