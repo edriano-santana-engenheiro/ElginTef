@@ -16,7 +16,7 @@ A chave `013-000` não é retornada pela adquirente. Utilize o valor presente em
 
 Exemplo:
 
-<img width="362" height="319" alt="image" src="https://github.com/user-attachments/assets/8487d39c-8464-44a4-8791-67934fae46fc" />
+<img width="387" height="330" alt="image" src="https://github.com/user-attachments/assets/f1696fce-0a04-4e13-b9b6-b616f2cef9be" />
 
 <br/><br/>
 Caso tenha qualquer dúvida, procure a equipe de suporte TEF no WhatsApp: https://linktr.ee/elgin_meios_de_pagamento
