@@ -1,6 +1,7 @@
 ## Olá parceiro de software e revenda TEF Elgin!
 
-🔹Entenda agora mesmo sobre o uso da adquirente VERO e o modo no qual o código de autorização é retornado via DLL E1 e troca de arquivos (Intpos).
+Quando utilizada adquirente **VERO**, o código de autorização retornado em transações **Banrisul** apresenta-se em chaves específicas. <br/>
+Entenda a seguir!
 
 ## 📚 Via DLL E1
 
