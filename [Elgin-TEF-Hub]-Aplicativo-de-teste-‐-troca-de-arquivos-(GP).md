@@ -27,6 +27,9 @@ Siga até o diretório `C:\Elgin\TEF`, verifique se o Gerenciador Padrão TEF (E
 
 ## ✏️ Exemplo de uso
 
+> [!IMPORTANT]  
+> Certifique-se do caminho configurado no Gerenciador Padrão TEF seja o mesmo aplicado no aplicativo de teste (exemplo) aqui utilizado.
+
 Selecionando a opção "Venda", o Intpos com cabeçalho/header 'CRT' será enviado à pasta de requisição configurada em "Caminho de escrita para arquivo" e assim, após o Gerenciador Padrão TEF reconhecer o Intpos.001, iniciará a solicitação.
 
 ### ℹ️ Tela do aplicativo de teste
