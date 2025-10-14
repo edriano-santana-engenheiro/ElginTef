@@ -36,6 +36,7 @@ Selecionando a opção "Venda", o Intpos com cabeçalho/header 'CRT' será envia
 ### ℹ️ Tela do Gerenciador Padrão TEF
 
 <img width="844" height="615" alt="image" src="https://github.com/user-attachments/assets/3fd8b434-2d6a-4ebc-957e-f1111087ad6b" />
+
 <br/><br/>
 Caso tenha qualquer dúvida, procure a equipe de suporte TEF no WhatsApp: https://linktr.ee/elgin_meios_de_pagamento 
 
