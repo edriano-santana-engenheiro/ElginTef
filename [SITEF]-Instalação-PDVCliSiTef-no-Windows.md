@@ -101,6 +101,7 @@ Selecione o Sistema Operacional do terminal do cliente e selecione "1- Confirma"
 
 <img width="885" height="440" alt="image" src="https://github.com/user-attachments/assets/44e21546-488a-4bf5-9d9e-0bb0236ab992" />
 
+### ➡️ Finalização da configuração
 Por fim, na tela de configurações, selecione "9 - Encerra":
 
 <img width="459" height="279" alt="image" src="https://github.com/user-attachments/assets/c99c9daf-7413-4158-abf8-15696fb7749a" />
