@@ -1,7 +1,7 @@
 ## Olá parceiro de software e revenda TEF Elgin!
 
 
-### 🎯 Hoje falaremos sobre a configuração de TLS da Fiserv no PDV em terminais com Windows e Linux!
+### 🎯 Hoje falaremos sobre a configuração de TLS da Fiserv no PDV Windows/Linux!
 
 ✏️ **O que é ?**  
 O TLS (Transport Layer Security) é um protocolo projetado para fornecer segurança na comunicação entre dispositivos na internet. No contexto do SiTef, é uma linha direta de conexão entre o PDV e o servidor SiTef.
@@ -19,9 +19,9 @@ O TLS (Transport Layer Security) é um protocolo projetado para fornecer seguran
 *** 
 
 ### 🔧 Como configurar no PDV?
-**É possível configurar a conexão de TLS através de 2 formas: Configuração no arquivo CliSiTef.ini **ou** através do arquivo CONFITLS.INI:**
+**Para facilitar, vamos listar aqui os dois métodos de configuração, que são: Via CliSiTef.ini **ou** via CONFITLS.INI:**
 
-### 🔍 **Configurando a Clisitef.ini:**
+### 🔍 **Configurando o Clisitef.ini:**
 
 1️⃣ Inserir no arquivo Clisitef.ini, os parâmetros abaixo:
 
