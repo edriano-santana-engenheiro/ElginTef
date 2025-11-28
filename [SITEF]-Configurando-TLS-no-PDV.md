@@ -34,7 +34,7 @@ O TLS (Transport Layer Security) é um protocolo projetado para fornecer seguran
 
 2️⃣ Criar no bloco de notas um arquivo nomeado como "ArqTokenConfiTLS.txt", contendo o token no formato: "XXXX-XXXX-XXXX-XXXX" e salvar o arquivo no mesmo diretório da biblioteca Clisitef.  
 3️⃣ Salvar ambos os arquivos, reiniciar a automação e efetuar uma transação. **Obs: Em alguns casos, pode ser obtido o retorno "Erro de conexão com o servidor - Registre o terminal"**;  
-4️⃣ Obtido este retorno, basta acionar o canal de suporte para autorização do token de conexão.
+4️⃣ Obtido este retorno **ou** **atualizando tabelas**, basta acionar o canal de suporte para autorização do token de conexão.
 
 
 > [!TIP]
@@ -58,8 +58,10 @@ O TLS (Transport Layer Security) é um protocolo projetado para fornecer seguran
 
 3️⃣ Reiniciar a automação comercial e realizar uma transação. **Obs: Em alguns casos, pode ser obtido o retorno "Erro de conexão com o servidor - Registre o terminal"**
 
-4️⃣ Obtido este retorno, basta acionar o canal de suporte para autorização do token de conexão.
+4️⃣ Obtido este retorno **ou** **atualizando tabelas**, basta acionar o canal de suporte para autorização do token de conexão.
 
+> [!TIP]
+> O nome do arquivo deve ser salvo obrigatoriamente em letras maiúsculas.
 
 
 
