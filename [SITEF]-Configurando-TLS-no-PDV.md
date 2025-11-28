@@ -19,7 +19,7 @@ O TLS (Transport Layer Security) é um protocolo projetado para fornecer seguran
 *** 
 
 ### 🔧 Como configurar no PDV?
-**Para facilitar, vamos listar aqui os dois métodos de configuração, que são: Via CliSiTef.ini **ou** via CONFITLS.INI:**
+**Para facilitar, vamos listar aqui dois métodos de configuração, que são: Via CliSiTef.ini **ou** via CONFITLS.INI:**
 
 ### 🔍 **Configurando o Clisitef.ini:**
 
