@@ -1,7 +1,7 @@
 ## Requisitos
 
 - Ser homologado com o **Elgin TEF Hub**
-- POS de **produção**
+- Ter um POS de **produção**
 
 ## 🖥️ Modelos Homologados por Adquirente
 
