@@ -7,16 +7,24 @@ Informamos que será realizada uma atualização sistêmica no client, para mant
 
 
 
-✔️S**e a versão do TEFHub instalada, for igual ou superior à 05.00.00**: <br/>
-Passo 1. Acesse o diretório C:\Elgin\TEF\Provider3\bin\ <br/>
-Passo 2. Apague o arquivo “ca-bundle.crt” <br/>
-Passo 3. Reinicie o cliente do tef hub e realize uma nova transação. <br/>
-</br>
+⚠️ **Se a versão do tef hub instalada, for igual ou superior à 05.00.00:**  
 
-✔️**Se a versão do TEFHub instalada, for abaixo da versão 05.00.00**: <br/>
-Passo 1. Acesse o diretório C:\CTF Client\bin\ <br/>
-Passo 2. Apague o arquivo “ca-bundle.crt” <br/>
-Passo 3. Reinicie o cliente do tef hub e realize uma nova transação. <br/>
+Passo 1. Acesse o diretório C:\Elgin\TEF\Provider3\bin\  
+
+Passo 2. Apague o arquivo “ca-bundle.crt”  
+
+Passo 3. Reinicie o cliente do tef hub e realize uma nova transação.  
+
+---
+
+⚠️  **Se a versão do tef hub instalada, for abaixo da versão 05.00.00:**  
+
+Passo 1. Acesse o diretório C:\CTF Client\bin\  
+
+Passo 2. Apague o arquivo “ca-bundle.crt”  
+
+Passo 3. Reinicie o cliente do tef hub e realize uma nova transação.  
+
 
 
 
