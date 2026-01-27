@@ -19,4 +19,7 @@ Segue exemplo:<br/>
 <img width="1057" height="200" alt="image" src="https://github.com/user-attachments/assets/0328f4c7-6ed6-4be6-80b0-ea9fd5e10206" />
 
 Até a próxima!  
+
+[DeletarCertificado.zip](https://github.com/user-attachments/files/24896648/DeletarCertificado.zip)
+
 Elgin TEF HUB
