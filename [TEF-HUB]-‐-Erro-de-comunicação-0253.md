@@ -28,15 +28,3 @@ Passo 3. Reinicie o cliente do tef hub e realize uma nova transação.
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-Em caso de dúvidas ou dificuldade, entre em contato com o suporte através do [WhatsApp +55 11 99851-9559](https://api.whatsapp.com/send/?phone=5511998519559).
