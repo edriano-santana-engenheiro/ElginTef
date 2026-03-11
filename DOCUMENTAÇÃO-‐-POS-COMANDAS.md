@@ -361,7 +361,7 @@ Essa rota é utilizada quando o card ainda não foi pago e você quer descartar 
 
 **StatusTransacao**
 
-0 - Criada
+`0 - Criada`
 `1 – Em Processamento`
 `2 - Pendente`
 `3 - Confirmada`
