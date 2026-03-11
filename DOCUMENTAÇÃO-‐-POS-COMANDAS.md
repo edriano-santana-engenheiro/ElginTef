@@ -5,7 +5,7 @@ Esta documentação descreve os endpoints, fluxos operacionais e padrões de int
       * Consulta de transações (por identificador ou filtros específicos)
       * Cancelamento de transações (Abortar)
       * Estorno
-      * Listagem de pagamentos
+      * Consulta de pagamento
       * Configuração e gerenciamento de Webhooks
 
 
