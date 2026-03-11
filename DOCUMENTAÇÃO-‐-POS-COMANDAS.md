@@ -1,3 +1,8 @@
+
+<img width="1200" height="170" alt="imgDetProduto_e9771b18-d8c5-4a46-872a-18c14bae9f4d_01desktop" src="https://github.com/user-attachments/assets/a15ce598-c01e-4d09-9328-883b43c9d758" />
+
+
+
 O POS Comandas é uma solução de pagamento ELGIN que utiliza Smart Pos, projetada para integração sistêmica por meio de API REST.
 Esta documentação descreve os endpoints, fluxos operacionais e padrões de integração necessários para o gerenciamento completo das transações de pagamento realizadas no POS Comandas. A API disponibiliza operações para:
 
