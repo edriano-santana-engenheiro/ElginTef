@@ -361,8 +361,8 @@ Essa rota é utilizada quando o card ainda não foi pago e você quer descartar 
 `0 - Não especificado`
 `1 - Débito`
 `2 - Crédito`
-`3 - Voucher`
-`4 - PIX`
+`3 - PIX`
+`4 - Voucher`
 
 **StatusTransacao**
 
