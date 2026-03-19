@@ -172,42 +172,73 @@ No POS comanda você também consegue consultar requisições enviadas. Para iss
 **Exemplo de Resposta:**
 
 `{`
-	`"id": "c400c07b-0ee3-4386-a2fc-2ad7f7b54f53",`
-	`"elginRef": 162633,`
+	`"id": "d5317e5d-b0c3-4de3-81ec-ba0f09543dc0",`
+	`"elginRef": 163200,`
 	`"intervaloEntreBuscas": 3,`
 	`"maximoIteracoes": 240,`
 	`"requerConfirmacao": false,`
-	`"mensagemOperador": "TRANSACAO CRIADA",`
-	`"status": 0,`
+	`"mensagemOperador": "TRANSACAO CANCELADA",`
+	`"status": 8,`
 	`"documento": "22604690000120",`
 	`"codigoAutorizacao": "",`
-	`"bandeira": "",`
-	`"nsu": null,`
-	`"adquirente": "",`
-	`"documentoAdquirente": "",`
+	`"bandeira": "MASTERCARD",`
+	`"nsu": "031014020612",`
+	`"adquirente": "PAGSEGURO",`
+	`"documentoAdquirente": null,`
 	`"numeroCartao": "",`
 	`"dataAutorizacaoPagamento": null,`
-	`"viaCliente": null,`
-	`"viaEstabelecimento": null,`
-	`"mensagem": "TRANSACAO CRIADA",`
-	`"resposta": "",`
-	`"identificadorOrigem": "3205702451170446",`
+	`"viaCliente": [`
+		`"-== CANCELAMENTO ==-",`
+		`"Via Cliente",`
+		`"",`
+		`"ELGIN TEFHUB - POSCOMANDA",`
+		`"R. Olimpíadas, 205 - 7° andar",`
+		`"CPF/CNPJ: 22604690000120",`
+		`"",`
+		`"Valor: R$ 5.00",`
+		`"Data: 10/03/2026  Hora: 14:27:31",`
+		`"ElginREF: 163200",`
+		`"",`
+		`"cAut: ",`
+		`"",`
+		`"Comprovante informativo",`
+		`"Não tem validade para outros fins.",`
+		`"Cupom válido impresso no POS."`
+	`],`
+	`"viaEstabelecimento": [`
+		`"-== CANCELAMENTO ==-",`
+		`"Via Estabelecimento",`
+		`"",`
+		`"ELGIN TEFHUB - POSCOMANDA",`
+		`"R. Olimpíadas, 205 - 7° andar",`
+		`"CPF/CNPJ: 22604690000120",`
+		`"",`
+		`"Valor: R$ 5.00",`
+		`"Data: 10/03/2026  Hora: 14:27:31",`
+		`"ElginREF: 163200",`
+		`"",`
+		`"cAut: ",`
+		`"",`
+		`"Comprovante informativo",`
+		`"Não tem validade para outros fins.",`
+		`"Cupom válido impresso no POS."`
+	`],`
+	`"mensagem": "TRANSACAO CANCELADA",`
+	`"resposta": "00",`
+	`"identificadorOrigem": "45123657024177533",`
 	`"valor": 500,`
-	`"dataTransacao": "2026-03-09T18:55:44.462Z",`
-	`"moeda": 0,`
-	`"descricao": "Mesa #05",`
+	`"dataTransacao": "2026-03-10T11:42:50.281Z",`
+	`"moeda": null,`
+	`"descricao": null,`
 	`"modalidadeTransacao": 2,`
 	`"parcelas": 1,`
 	`"tipoFinanciamento": 1,`
-	`"codigoDoPedido": "Pedido #123",`
-	`"prioridade": 0,`
+	`"codigoDoPedido": null,`
+	`"prioridade": null,`
 	`"destino": "846a6b5f68dcc478",`
 	`"tipoDestino": 0,`
-	`"complemento": {`
-		`"nome": "Entrega João",`
-		`"documento": "12345678901234"`
-	`}`
-`} `
+	`"complemento": null`
+`}`
 
 
 ## 6.  Estornar Pagamento
