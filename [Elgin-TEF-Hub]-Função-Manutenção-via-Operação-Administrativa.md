@@ -1,6 +1,6 @@
-**Olá, parceiro TEF Hub!**
+## Olá parceiro de software e revenda TEF Elgin!
 
-O TEF Hub versão 03.02.02 ou superior, possui uma nova função administrativa, a **5 - Manutenção**!<br/>
+O TEF Hub versão 03.02.02 ou superior, possui a função administrativa **5 - Manutenção**!<br/>
 
 ## Funcionalidade
 Esta função permite que o PDV seja desassociado do CNPJ aplicado via TEF Hub e assim, uma nova ativação poderá ser realizada.
