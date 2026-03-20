@@ -44,11 +44,13 @@ Nos passos a seguir você tem toda documentação das requisições de pagamento
 
 ## 2. Configurando URL BASE
 
-Toda requisição você usará a URL base descrita abaixo:
+Toda requisição em homologação você usará a URL base descrita abaixo:
 
 **Base URL:**
 `https://hml-elginpay-cap-core-gsfsbndphncyamdz.brazilsouth-01.azurewebsites.net/api/v1`
 `Formato: JSON | Protocolo: HTTPS | Autenticação: Bearer JWT`
+
+**OBS:** Após sistema pronto e homologado você receberá a URL base de produção.
 
 ## 3.  Configuração de Webhook
 
