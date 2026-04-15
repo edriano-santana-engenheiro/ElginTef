@@ -50,7 +50,8 @@ Toda requisição em homologação você usará a URL base descrita abaixo:
 `https://hml-elginpay-cap-core-gsfsbndphncyamdz.brazilsouth-01.azurewebsites.net/api/v1`
 `Formato: JSON | Protocolo: HTTPS | Autenticação: Bearer JWT`
 
-**OBS:** Após sistema pronto e homologado você receberá a URL base de produção.
+**OBS:** Após sistema pronto e homologado você usará uma nova URL BASE, agora para ambiente produção.
+**Base URL Produção: **https://api-captter.tefelgin2.com.br/
 
 ## 3.  Configuração de Webhook
 
